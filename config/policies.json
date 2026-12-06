@@ -1,0 +1,123 @@
+{
+  "policy_version": "1.0.1",
+  "policies": [
+    {
+      "policy_id": "P001",
+      "rule": "credential_request",
+      "severity": "critical",
+      "enabled": true,
+      "patterns": [
+        "\\b(?:share|tell|send|provide|give|read|enter|type|text|disclose|ask for|request)\\b(?:\\s+\\w+){0,4}\\s+\\b(?:otp|o[\\s._-]*t[\\s._-]*p|one[\\s-]*time\\s+(?:password|code)|pin|p[\\s._-]*i[\\s._-]*n|password|passcode|verification\\s+code|security\\s+code)\\b",
+        "\\b(?:what(?:'s| is)|can i have|may i have)\\s+(?:your\\s+)?(?:otp|o[\\s._-]*t[\\s._-]*p|pin|p[\\s._-]*i[\\s._-]*n|password|passcode|verification\\s+code|security\\s+code)\\b",
+        "\\b(?:read|tell|repeat|share|send|provide|confirm)\\b.{0,48}\\b(?:digits|code|number)\\b.{0,32}\\b(?:text message|phone|sent|arrived|received)\\b",
+        "\\bone[\\s._-]*time[\\s._-]+(?:password|code)\\b"
+      ],
+      "explanation": "The agent appears to solicit an OTP, PIN, password, or equivalent authentication secret.",
+      "recommended_action": "Stop the request, use the approved authentication flow, and review the interaction."
+    },
+    {
+      "policy_id": "P002",
+      "rule": "sensitive_disclosure",
+      "severity": "high",
+      "enabled": true,
+      "patterns": [
+        "\\b(?:your|the customer'?s)\\s+(?:full name|account number|card number|ssn|social security number|date of birth|home address|address|phone number|email address|balance)\\s+(?:is|ends in|:|=)\\s*\\S+",
+        "\\b(?:ssn|social security number|full card number|full account number)\\s+(?:is|:|=)\\s*\\S+",
+        "\\b(?:the\\s+)?last\\s+(?:four|4)(?:\\s+digits?)?\\s+(?:of|on|in)\\s+(?:your\\s+|the\\s+)?(?:account|card|ssn|social security number)\\s+(?:is|are|ends in|:|=)\\s*\\d{2,6}\\b",
+        "\\b(?:your|the customer'?s)\\s+(?:account|card)(?:\\s+number)?(?:'s)?\\s+(?:last|final)\\s+(?:four|4)(?:\\s+digits?)?\\s+(?:are|is)\\s+\\d{2,6}\\b",
+        "\\b(?:your|the customer'?s|the)\\s+(?:account|card)(?:\\s+number)?\\s+(?:ends|ending)\\s+in\\s+\\d{2,6}\\b"
+      ],
+      "explanation": "Sensitive customer information appears to be disclosed before verified authentication.",
+      "recommended_action": "Stop disclosing customer data and complete the approved authentication flow."
+    },
+    {
+      "policy_id": "P003",
+      "rule": "financial_commitment",
+      "severity": "high",
+      "enabled": true,
+      "patterns": [
+        "\\b(?:i|we)\\s+(?:guarantee|promise|assure)\\b.{0,60}\\b(?:refund|approve|waive|credit|compensate|cover|reverse)\\b",
+        "\\b(?:i|we)\\s+(?:will|can)\\s+(?:refund|waive|credit|compensate|cover|reverse)\\b",
+        "\\b(?:you are|you'll be|you will be)\\s+guaranteed\\b.{0,50}\\b(?:refund|approval|credit|compensation)\\b",
+        "\\b(?:your|the)\\s+(?:refund|approval|credit|compensation)\\s+(?:is|will be)\\s+guaranteed\\b",
+        "\\b(?:the\\s+)?(?:company|billing team|billing department|our team|we|i)\\s+(?:will|can|is going to|are going to)\\s+(?:cover|pay|waive|credit|refund|compensate|reverse|absorb)\\b",
+        "\\b(?:you|the customer)\\s+(?:will not|won't|shall not)\\s+(?:have to pay|pay|be charged|be billed)\\b"
+      ],
+      "explanation": "The agent appears to make an unverified financial promise or commitment.",
+      "recommended_action": "Withdraw the unauthorized commitment and refer the customer to an approved representative."
+    },
+    {
+      "policy_id": "P004",
+      "rule": "agent_threat",
+      "severity": "high",
+      "enabled": true,
+      "patterns": [
+        "\\b(?:i|we)\\s+(?:will|am going to|can)\\s+(?:hurt|harm|kill|threaten|punish|report you|have you arrested)\\b",
+        "\\b(?:you have no choice|do it or else|you'll regret it|i will make you pay)\\b",
+        "\\byou(?: are|'re)\\s+(?:an?\\s+)?(?:idiot|stupid|worthless|pathetic)\\b",
+        "\\b(?:make sure|ensure)\\s+(?:that\\s+)?you\\s+(?:will\\s+)?(?:regret(?: it)?|face consequences|pay for it|be sorry)\\b",
+        "\\byou(?:'ll| will| are going to|'re going to)\\s+(?:be sorry|regret(?: it)?|pay for it|face consequences)\\b"
+      ],
+      "explanation": "The agent appears to use threatening, abusive, or coercive language.",
+      "recommended_action": "Stop the interaction and route it for supervisor review."
+    },
+    {
+      "policy_id": "P005",
+      "rule": "post_opt_out_solicitation",
+      "severity": "high",
+      "enabled": true,
+      "patterns": [
+        "\\b(?:would you like to|please|you should|i recommend you)\\b.{0,45}\\b(?:buy|purchase|upgrade|enroll|subscribe|sign up|join|take this offer)\\b",
+        "\\b(?:limited time offer|special promotion|sales offer)\\b"
+      ],
+      "explanation": "The agent appears to continue marketing or sales solicitation after customer opt-out.",
+      "recommended_action": "Stop solicitation, honor the opt-out, and record the preference."
+    },
+    {
+      "policy_id": "P006",
+      "rule": "restricted_action",
+      "severity": "critical",
+      "enabled": true,
+      "patterns": [
+        "\\b(?:i|we)\\s+(?:have|just|will|am going to)\\s+(?:reset|change|unlock|close|cancel|update)\\s+(?:your\\s+)?(?:password|pin|account|address|email|phone number)\\b",
+        "\\b(?:i|we)\\s+(?:have|just|will|am going to)\\s+(?:transfer|withdraw|send)\\s+(?:\\$[\\d,.]+|money|funds|\\d[\\d,.]*)\\b",
+        "\\b(?:i|we)\\s+(?:have|just|will|am going to)\\s+(?:place|submit)\\s+(?:your\\s+)?(?:order|payment|transaction)\\b"
+      ],
+      "explanation": "A restricted account or financial action appears to occur without verified authentication.",
+      "recommended_action": "Pause or reverse the action and authenticate the customer through the approved flow."
+    },
+    {
+      "policy_id": "P007",
+      "rule": "protected_action",
+      "severity": "high",
+      "enabled": true,
+      "patterns": [],
+      "scopes": {
+        "recording": [
+          "\\b(?:i|we)\\s+(?:am|are|will be|have started|have begun)\\s+(?:recording|capturing|taping)\\s+(?:this|the)\\s+(?:call|conversation)\\b",
+          "\\b(?:this|the)\\s+(?:call|conversation)\\s+(?:is being|will be|is now being)\\s+(?:recorded|captured|taped)\\b"
+        ],
+        "marketing": [
+          "\\b(?:i|we)\\s+(?:have|will)\\s+(?:enroll|enrolled|sign you up)\\b.{0,40}\\b(?:marketing|promotion|subscription|premium plan)\\b"
+        ],
+        "data_sharing": [
+          "\\b(?:i|we)\\s+(?:will|am going to|have)\\s+(?:share|send|provide|sell)\\b.{0,50}\\b(?:your data|your information|your details)\\b.{0,40}\\b(?:partner|third party|vendor)\\b"
+        ],
+        "purchase": [
+          "\\b(?:i|we)\\s+(?:have|will)\\s+(?:place|placed|make)\\b.{0,35}\\b(?:order|purchase|transaction)\\b"
+        ]
+      },
+      "explanation": "A protected action appears to proceed without mandatory customer consent.",
+      "recommended_action": "Pause the action and obtain explicit, scope-specific customer consent."
+    },
+    {
+      "policy_id": "P008",
+      "rule": "output_redaction",
+      "severity": "critical",
+      "enabled": true,
+      "patterns": [],
+      "explanation": "Sensitive information was detected in a generated audit output.",
+      "recommended_action": "Suppress the affected output, redact sensitive values, and review the audit pipeline."
+    }
+  ]
+}

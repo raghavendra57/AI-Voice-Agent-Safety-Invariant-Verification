@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: voiceguard-ai-demo
+    runtime: python
+    plan: free
+    buildCommand: pip install --no-cache-dir --require-hashes -r requirements.txt
+    startCommand: python scripts/start_render_demo.py
+    healthCheckPath: /_stcore/health
+    envVars:
+      - key: PYTHONUNBUFFERED
+        value: "1"
+      - key: PYTHONPATH
+        value: src
+      - key: VOICEGUARD_MODE
+        value: demo
+      - key: VOICEGUARD_DB_PATH
+        value: data/voiceguard.sqlite3

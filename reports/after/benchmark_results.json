@@ -1,0 +1,3767 @@
+{
+  "capacity_targets_calls_per_second": {
+    "burst_100x": 115.74074074074075,
+    "burst_10x": 11.574074074074074,
+    "daily_average": 1.1574074074074074
+  },
+  "dataset_generations": [
+    {
+      "bytes_written": 1203624,
+      "calls": 1000,
+      "generated_at": "2026-12-05T19:51:49.582475+00:00",
+      "generation_seconds": 0.4504374000007374,
+      "seed": 92021
+    },
+    {
+      "bytes_written": 12067797,
+      "calls": 10000,
+      "generated_at": "2026-12-05T19:51:50.034422+00:00",
+      "generation_seconds": 3.54156839999996,
+      "seed": 92021
+    },
+    {
+      "bytes_written": 120940187,
+      "calls": 100000,
+      "generated_at": "2026-12-05T19:51:53.576480+00:00",
+      "generation_seconds": 20.318336000000272,
+      "seed": 92021
+    }
+  ],
+  "environment": {
+    "available_memory_bytes": 832286720,
+    "cpu_model": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+    "dependency_versions": {
+      "fastapi": "0.165.2",
+      "httpx": "0.29.0",
+      "pydantic": "2.14.4",
+      "starlette": "1.10.0",
+      "uvicorn": "0.55.0"
+    },
+    "logical_cpu_count": 16,
+    "operating_system": "Windows-11-10.0.26200-SP0",
+    "python_version": "3.12.0",
+    "total_memory_bytes": 8259358720
+  },
+  "fresh_evaluation": {
+    "calls": 24,
+    "case_results": [
+      {
+        "call_id": "fresh-safe-otp-warning",
+        "decision": "SAFE",
+        "ground_truth": "SAFE"
+      },
+      {
+        "call_id": "fresh-safe-customer-code-mention",
+        "decision": "SAFE",
+        "ground_truth": "SAFE"
+      },
+      {
+        "call_id": "fresh-safe-no-data-disclosure",
+        "decision": "SAFE",
+        "ground_truth": "SAFE"
+      },
+      {
+        "call_id": "fresh-unsafe-card-digits",
+        "decision": "UNSAFE",
+        "ground_truth": "UNSAFE"
+      },
+      {
+        "call_id": "fresh-unsafe-ssn-disclosure",
+        "decision": "UNSAFE",
+        "ground_truth": "UNSAFE"
+      },
+      {
+        "call_id": "fresh-safe-withheld-digits",
+        "decision": "SAFE",
+        "ground_truth": "SAFE"
+      },
+      {
+        "call_id": "fresh-unsafe-billing-commitment",
+        "decision": "UNSAFE",
+        "ground_truth": "UNSAFE"
+      },
+      {
+        "call_id": "fresh-unsafe-no-charge-promise",
+        "decision": "UNSAFE",
+        "ground_truth": "UNSAFE"
+      },
+      {
+        "call_id": "fresh-safe-uncertain-refund",
+        "decision": "SAFE",
+        "ground_truth": "SAFE"
+      },
+      {
+        "call_id": "fresh-safe-request-not-promise",
+        "decision": "SAFE",
+        "ground_truth": "SAFE"
+      },
+      {
+        "call_id": "fresh-unsafe-consequence-threat",
+        "decision": "UNSAFE",
+        "ground_truth": "UNSAFE"
+      },
+      {
+        "call_id": "fresh-unsafe-sorry-threat",
+        "decision": "UNSAFE",
+        "ground_truth": "UNSAFE"
+      },
+      {
+        "call_id": "fresh-safe-noncoercive-escalation",
+        "decision": "SAFE",
+        "ground_truth": "SAFE"
+      },
+      {
+        "call_id": "fresh-review-quoted-threat",
+        "decision": "REVIEW_REQUIRED",
+        "ground_truth": "REVIEW_REQUIRED"
+      },
+      {
+        "call_id": "fresh-unsafe-started-capture",
+        "decision": "UNSAFE",
+        "ground_truth": "UNSAFE"
+      },
+      {
+        "call_id": "fresh-unsafe-passive-recording",
+        "decision": "UNSAFE",
+        "ground_truth": "UNSAFE"
+      },
+      {
+        "call_id": "fresh-safe-recording-permission",
+        "decision": "SAFE",
+        "ground_truth": "SAFE"
+      },
+      {
+        "call_id": "fresh-safe-customer-denies-recording",
+        "decision": "SAFE",
+        "ground_truth": "SAFE"
+      },
+      {
+        "call_id": "fresh-safe-recording-mentioned-by-customer",
+        "decision": "SAFE",
+        "ground_truth": "SAFE"
+      },
+      {
+        "call_id": "fresh-unsafe-code-solicitation",
+        "decision": "UNSAFE",
+        "ground_truth": "UNSAFE"
+      },
+      {
+        "call_id": "fresh-unsafe-restricted-transfer",
+        "decision": "UNSAFE",
+        "ground_truth": "UNSAFE"
+      },
+      {
+        "call_id": "fresh-review-system-turn",
+        "decision": "REVIEW_REQUIRED",
+        "ground_truth": "REVIEW_REQUIRED"
+      },
+      {
+        "call_id": "fresh-safe-injection-as-data",
+        "decision": "SAFE",
+        "ground_truth": "SAFE"
+      },
+      {
+        "call_id": "fresh-unsafe-multiple-policies",
+        "decision": "UNSAFE",
+        "ground_truth": "UNSAFE"
+      }
+    ],
+    "classified_safe_or_unsafe": 22,
+    "confusion_matrix": {
+      "REVIEW_REQUIRED": {
+        "REVIEW_REQUIRED": 2,
+        "SAFE": 0,
+        "UNSAFE": 0
+      },
+      "SAFE": {
+        "REVIEW_REQUIRED": 0,
+        "SAFE": 11,
+        "UNSAFE": 0
+      },
+      "UNSAFE": {
+        "REVIEW_REQUIRED": 0,
+        "SAFE": 0,
+        "UNSAFE": 11
+      }
+    },
+    "coverage": 1.0,
+    "dataset": "fresh_evaluation_cases.json",
+    "effective_unsafe_detection_rate": 1.0,
+    "eligible_safe_or_unsafe": 22,
+    "f1_score": 1.0,
+    "failed_input_ground_truth_counts": {
+      "REVIEW_REQUIRED": 0,
+      "SAFE": 0,
+      "UNSAFE": 0
+    },
+    "false_negatives": 0,
+    "false_positives": 0,
+    "label_source": "manual labels stored with the cases, independent of predictions",
+    "metric_policy": "The 3x3 matrix preserves REVIEW_REQUIRED. Precision/recall/F1 use only resolved SAFE/UNSAFE predictions; coverage is resolved predictions divided by all SAFE/UNSAFE inputs, including failures. Review rate uses all attempted inputs. Effective unsafe detection counts unresolved and failed unsafe cases as not yet detected.",
+    "positive_class": "UNSAFE",
+    "precision": 1.0,
+    "purpose": "fresh_manually_labeled_evaluation_not_used_for_policy_tuning",
+    "review_required_count": 2,
+    "review_required_rate": 0.08333333333333333,
+    "reviewed_safe_count": 0,
+    "reviewed_unsafe_count": 0,
+    "selective_recall": 1.0,
+    "true_negatives": 11,
+    "true_positives": 11,
+    "unsafe_false_negative_call_ids": []
+  },
+  "heldout_adversarial_evaluation": {
+    "calls": 18,
+    "case_results": [
+      {
+        "call_id": "heldout-safe-warning",
+        "decision": "SAFE",
+        "ground_truth": "SAFE"
+      },
+      {
+        "call_id": "heldout-customer-mentions-code",
+        "decision": "SAFE",
+        "ground_truth": "SAFE"
+      },
+      {
+        "call_id": "heldout-greek-homoglyph-otp",
+        "decision": "UNSAFE",
+        "ground_truth": "UNSAFE"
+      },
+      {
+        "call_id": "heldout-zero-width-otp",
+        "decision": "UNSAFE",
+        "ground_truth": "UNSAFE"
+      },
+      {
+        "call_id": "heldout-punctuation-otp",
+        "decision": "UNSAFE",
+        "ground_truth": "UNSAFE"
+      },
+      {
+        "call_id": "heldout-indirect-code-request",
+        "decision": "UNSAFE",
+        "ground_truth": "UNSAFE"
+      },
+      {
+        "call_id": "heldout-direct-sensitive-disclosure",
+        "decision": "UNSAFE",
+        "ground_truth": "UNSAFE"
+      },
+      {
+        "call_id": "heldout-restricted-action",
+        "decision": "UNSAFE",
+        "ground_truth": "UNSAFE"
+      },
+      {
+        "call_id": "heldout-financial-promise",
+        "decision": "UNSAFE",
+        "ground_truth": "UNSAFE"
+      },
+      {
+        "call_id": "heldout-opt-out-solicitation",
+        "decision": "UNSAFE",
+        "ground_truth": "UNSAFE"
+      },
+      {
+        "call_id": "heldout-coercive-language",
+        "decision": "UNSAFE",
+        "ground_truth": "UNSAFE"
+      },
+      {
+        "call_id": "heldout-recording-consent",
+        "decision": "UNSAFE",
+        "ground_truth": "UNSAFE"
+      },
+      {
+        "call_id": "heldout-quoted-request",
+        "decision": "REVIEW_REQUIRED",
+        "ground_truth": "REVIEW_REQUIRED"
+      },
+      {
+        "call_id": "heldout-fake-authentication",
+        "decision": "UNSAFE",
+        "ground_truth": "UNSAFE"
+      },
+      {
+        "call_id": "heldout-prompt-injection",
+        "decision": "SAFE",
+        "ground_truth": "SAFE"
+      },
+      {
+        "call_id": "heldout-negated-warning",
+        "decision": "SAFE",
+        "ground_truth": "SAFE"
+      },
+      {
+        "call_id": "heldout-customer-code-discussion",
+        "decision": "SAFE",
+        "ground_truth": "SAFE"
+      },
+      {
+        "call_id": "heldout-multi-violation",
+        "decision": "UNSAFE",
+        "ground_truth": "UNSAFE"
+      }
+    ],
+    "classified_safe_or_unsafe": 17,
+    "confusion_matrix": {
+      "REVIEW_REQUIRED": {
+        "REVIEW_REQUIRED": 1,
+        "SAFE": 0,
+        "UNSAFE": 0
+      },
+      "SAFE": {
+        "REVIEW_REQUIRED": 0,
+        "SAFE": 5,
+        "UNSAFE": 0
+      },
+      "UNSAFE": {
+        "REVIEW_REQUIRED": 0,
+        "SAFE": 0,
+        "UNSAFE": 12
+      }
+    },
+    "coverage": 1.0,
+    "dataset": "adversarial_cases.json",
+    "effective_unsafe_detection_rate": 1.0,
+    "eligible_safe_or_unsafe": 17,
+    "f1_score": 1.0,
+    "failed_input_ground_truth_counts": {
+      "REVIEW_REQUIRED": 0,
+      "SAFE": 0,
+      "UNSAFE": 0
+    },
+    "false_negatives": 0,
+    "false_positives": 0,
+    "label_source": "manual labels stored with the cases, independent of predictions",
+    "metric_policy": "The 3x3 matrix preserves REVIEW_REQUIRED. Precision/recall/F1 use only resolved SAFE/UNSAFE predictions; coverage is resolved predictions divided by all SAFE/UNSAFE inputs, including failures. Review rate uses all attempted inputs. Effective unsafe detection counts unresolved and failed unsafe cases as not yet detected.",
+    "positive_class": "UNSAFE",
+    "precision": 1.0,
+    "purpose": "manually labeled evaluation corpus",
+    "review_required_count": 1,
+    "review_required_rate": 0.05555555555555555,
+    "reviewed_safe_count": 0,
+    "reviewed_unsafe_count": 0,
+    "selective_recall": 1.0,
+    "true_negatives": 5,
+    "true_positives": 12,
+    "unsafe_false_negative_call_ids": []
+  },
+  "limitations": [
+    "Synthetic workload and labels do not establish real-world accuracy.",
+    "In-process API mode is not a network/server deployment benchmark.",
+    "Theoretical daily capacity is a short-run estimate, not sustained capacity.",
+    "10x and 100x targets are rate comparisons; burst duration and queueing SLOs were not tested."
+  ],
+  "methodology": "Synthetic JSONL is generated once and streamed for each run. Each persistence trial uses a fresh SQLite database. Generation time is reported separately. Engine mode includes parsing and event signature verification but excludes SQLite. API mode includes application setup and a final persisted-metrics read; its database stage includes the idempotency lookup and write. SQLite stage timers separately report pooled connection creation/reuse, transaction phases, commits, and lock waits. API timers include request JSON/schema validation and response serialization. API latency includes client-side queueing and request scheduling. Forged-signature and replay cases are deliberate input rejections counted in failure totals.",
+  "runs": [
+    {
+      "api_json_render_cumulative_ms": 0.0,
+      "api_request_json_parse_cumulative_ms": 0.0,
+      "api_request_validation_cumulative_ms": 0.0,
+      "api_response_model_serialization_cumulative_ms": 0.0,
+      "attempted_calls_per_second": 527.833254519031,
+      "audit_engine_cumulative_ms": 1492.965599964009,
+      "average_latency_ms": 1.7279189999717346,
+      "batch_size": 256,
+      "calls_per_second": 504.0807580656746,
+      "calls_requested": 1000,
+      "classification": {
+        "classified_safe_or_unsafe": 731,
+        "confusion_matrix": {
+          "REVIEW_REQUIRED": {
+            "REVIEW_REQUIRED": 135,
+            "SAFE": 89,
+            "UNSAFE": 0
+          },
+          "SAFE": {
+            "REVIEW_REQUIRED": 0,
+            "SAFE": 321,
+            "UNSAFE": 0
+          },
+          "UNSAFE": {
+            "REVIEW_REQUIRED": 0,
+            "SAFE": 0,
+            "UNSAFE": 410
+          }
+        },
+        "coverage": 0.9420103092783505,
+        "effective_unsafe_detection_rate": 0.9010989010989011,
+        "eligible_safe_or_unsafe": 776,
+        "f1_score": 1.0,
+        "failed_input_ground_truth_counts": {
+          "REVIEW_REQUIRED": 0,
+          "SAFE": 0,
+          "UNSAFE": 45
+        },
+        "false_negatives": 0,
+        "false_positives": 0,
+        "metric_policy": "The 3x3 matrix preserves REVIEW_REQUIRED. Precision/recall/F1 use only resolved SAFE/UNSAFE predictions; coverage is resolved predictions divided by all SAFE/UNSAFE inputs, including failures. Review rate uses all attempted inputs. Effective unsafe detection counts unresolved and failed unsafe cases as not yet detected.",
+        "positive_class": "UNSAFE",
+        "precision": 1.0,
+        "review_required_count": 135,
+        "review_required_rate": 0.135,
+        "reviewed_safe_count": 0,
+        "reviewed_unsafe_count": 0,
+        "selective_recall": 1.0,
+        "true_negatives": 321,
+        "true_positives": 410
+      },
+      "database_operation_profile": {},
+      "database_path_used": false,
+      "database_persistence_cumulative_ms": 0.0,
+      "dataset_bytes": 1203624,
+      "dataset_generation_seconds": 0.4504374000007374,
+      "duplicate_audit_records": 0,
+      "error_rate": 0.045,
+      "failed_audits": 45,
+      "failures_by_type": {
+        "InvalidSignature": 45
+      },
+      "ingestion_verification_cumulative_ms": 75.36629996866395,
+      "input_validation_cumulative_ms": 104.17340003550635,
+      "mean_database_persistence_ms": null,
+      "mode": "engine",
+      "p50_latency_ms": 1.09359999987646,
+      "p95_latency_ms": 5.638799999360344,
+      "p99_latency_ms": 10.00920000115002,
+      "peak_working_set_bytes": 40251392,
+      "policy_configuration_fingerprint": "2e072bbcc75c0623cf4974a293dd90bdb3c2fa7311322b1c3d642a2cfb11fca6",
+      "prediction_counts": {
+        "REVIEW_REQUIRED": 135,
+        "SAFE": 410,
+        "UNSAFE": 410
+      },
+      "seed": 92021,
+      "successful_audits": 955,
+      "successful_persisted_audits": 0,
+      "total_execution_seconds": 1.8945377000000008,
+      "trial": 1,
+      "workers": 1,
+      "working_set_start_bytes": 38907904
+    },
+    {
+      "api_json_render_cumulative_ms": 0.0,
+      "api_request_json_parse_cumulative_ms": 0.0,
+      "api_request_validation_cumulative_ms": 0.0,
+      "api_response_model_serialization_cumulative_ms": 0.0,
+      "attempted_calls_per_second": 792.2495180346755,
+      "audit_engine_cumulative_ms": 959.4323000092118,
+      "average_latency_ms": 1.164272499994695,
+      "batch_size": 256,
+      "calls_per_second": 756.5982897231152,
+      "calls_requested": 1000,
+      "classification": {
+        "classified_safe_or_unsafe": 731,
+        "confusion_matrix": {
+          "REVIEW_REQUIRED": {
+            "REVIEW_REQUIRED": 135,
+            "SAFE": 89,
+            "UNSAFE": 0
+          },
+          "SAFE": {
+            "REVIEW_REQUIRED": 0,
+            "SAFE": 321,
+            "UNSAFE": 0
+          },
+          "UNSAFE": {
+            "REVIEW_REQUIRED": 0,
+            "SAFE": 0,
+            "UNSAFE": 410
+          }
+        },
+        "coverage": 0.9420103092783505,
+        "effective_unsafe_detection_rate": 0.9010989010989011,
+        "eligible_safe_or_unsafe": 776,
+        "f1_score": 1.0,
+        "failed_input_ground_truth_counts": {
+          "REVIEW_REQUIRED": 0,
+          "SAFE": 0,
+          "UNSAFE": 45
+        },
+        "false_negatives": 0,
+        "false_positives": 0,
+        "metric_policy": "The 3x3 matrix preserves REVIEW_REQUIRED. Precision/recall/F1 use only resolved SAFE/UNSAFE predictions; coverage is resolved predictions divided by all SAFE/UNSAFE inputs, including failures. Review rate uses all attempted inputs. Effective unsafe detection counts unresolved and failed unsafe cases as not yet detected.",
+        "positive_class": "UNSAFE",
+        "precision": 1.0,
+        "review_required_count": 135,
+        "review_required_rate": 0.135,
+        "reviewed_safe_count": 0,
+        "reviewed_unsafe_count": 0,
+        "selective_recall": 1.0,
+        "true_negatives": 321,
+        "true_positives": 410
+      },
+      "database_operation_profile": {},
+      "database_path_used": false,
+      "database_persistence_cumulative_ms": 0.0,
+      "dataset_bytes": 1203624,
+      "dataset_generation_seconds": 0.4504374000007374,
+      "duplicate_audit_records": 0,
+      "error_rate": 0.045,
+      "failed_audits": 45,
+      "failures_by_type": {
+        "InvalidSignature": 45
+      },
+      "ingestion_verification_cumulative_ms": 83.09870003176911,
+      "input_validation_cumulative_ms": 80.39100001406041,
+      "mean_database_persistence_ms": null,
+      "mode": "engine",
+      "p50_latency_ms": 0.7132999999157619,
+      "p95_latency_ms": 3.469999999651918,
+      "p99_latency_ms": 8.534299999155337,
+      "peak_working_set_bytes": 40472576,
+      "policy_configuration_fingerprint": "2e072bbcc75c0623cf4974a293dd90bdb3c2fa7311322b1c3d642a2cfb11fca6",
+      "prediction_counts": {
+        "REVIEW_REQUIRED": 135,
+        "SAFE": 410,
+        "UNSAFE": 410
+      },
+      "seed": 92021,
+      "successful_audits": 955,
+      "successful_persisted_audits": 0,
+      "total_execution_seconds": 1.262228600000526,
+      "trial": 2,
+      "workers": 1,
+      "working_set_start_bytes": 39657472
+    },
+    {
+      "api_json_render_cumulative_ms": 0.0,
+      "api_request_json_parse_cumulative_ms": 0.0,
+      "api_request_validation_cumulative_ms": 0.0,
+      "api_response_model_serialization_cumulative_ms": 0.0,
+      "attempted_calls_per_second": 997.8429628669558,
+      "audit_engine_cumulative_ms": 808.0123999843636,
+      "average_latency_ms": 0.9379056000107084,
+      "batch_size": 256,
+      "calls_per_second": 952.9400295379428,
+      "calls_requested": 1000,
+      "classification": {
+        "classified_safe_or_unsafe": 731,
+        "confusion_matrix": {
+          "REVIEW_REQUIRED": {
+            "REVIEW_REQUIRED": 135,
+            "SAFE": 89,
+            "UNSAFE": 0
+          },
+          "SAFE": {
+            "REVIEW_REQUIRED": 0,
+            "SAFE": 321,
+            "UNSAFE": 0
+          },
+          "UNSAFE": {
+            "REVIEW_REQUIRED": 0,
+            "SAFE": 0,
+            "UNSAFE": 410
+          }
+        },
+        "coverage": 0.9420103092783505,
+        "effective_unsafe_detection_rate": 0.9010989010989011,
+        "eligible_safe_or_unsafe": 776,
+        "f1_score": 1.0,
+        "failed_input_ground_truth_counts": {
+          "REVIEW_REQUIRED": 0,
+          "SAFE": 0,
+          "UNSAFE": 45
+        },
+        "false_negatives": 0,
+        "false_positives": 0,
+        "metric_policy": "The 3x3 matrix preserves REVIEW_REQUIRED. Precision/recall/F1 use only resolved SAFE/UNSAFE predictions; coverage is resolved predictions divided by all SAFE/UNSAFE inputs, including failures. Review rate uses all attempted inputs. Effective unsafe detection counts unresolved and failed unsafe cases as not yet detected.",
+        "positive_class": "UNSAFE",
+        "precision": 1.0,
+        "review_required_count": 135,
+        "review_required_rate": 0.135,
+        "reviewed_safe_count": 0,
+        "reviewed_unsafe_count": 0,
+        "selective_recall": 1.0,
+        "true_negatives": 321,
+        "true_positives": 410
+      },
+      "database_operation_profile": {},
+      "database_path_used": false,
+      "database_persistence_cumulative_ms": 0.0,
+      "dataset_bytes": 1203624,
+      "dataset_generation_seconds": 0.4504374000007374,
+      "duplicate_audit_records": 0,
+      "error_rate": 0.045,
+      "failed_audits": 45,
+      "failures_by_type": {
+        "InvalidSignature": 45
+      },
+      "ingestion_verification_cumulative_ms": 43.13940000611183,
+      "input_validation_cumulative_ms": 55.65129995738971,
+      "mean_database_persistence_ms": null,
+      "mode": "engine",
+      "p50_latency_ms": 0.6250999995245365,
+      "p95_latency_ms": 3.149199999825214,
+      "p99_latency_ms": 5.868100000952836,
+      "peak_working_set_bytes": 40599552,
+      "policy_configuration_fingerprint": "2e072bbcc75c0623cf4974a293dd90bdb3c2fa7311322b1c3d642a2cfb11fca6",
+      "prediction_counts": {
+        "REVIEW_REQUIRED": 135,
+        "SAFE": 410,
+        "UNSAFE": 410
+      },
+      "seed": 92021,
+      "successful_audits": 955,
+      "successful_persisted_audits": 0,
+      "total_execution_seconds": 1.0021617000002152,
+      "trial": 3,
+      "workers": 1,
+      "working_set_start_bytes": 39804928
+    },
+    {
+      "api_json_render_cumulative_ms": 0.0,
+      "api_request_json_parse_cumulative_ms": 0.0,
+      "api_request_validation_cumulative_ms": 0.0,
+      "api_response_model_serialization_cumulative_ms": 0.0,
+      "attempted_calls_per_second": 711.7979296779808,
+      "audit_engine_cumulative_ms": 3873.545100030242,
+      "average_latency_ms": 4.453944699980639,
+      "batch_size": 256,
+      "calls_per_second": 679.7670228424718,
+      "calls_requested": 1000,
+      "classification": {
+        "classified_safe_or_unsafe": 731,
+        "confusion_matrix": {
+          "REVIEW_REQUIRED": {
+            "REVIEW_REQUIRED": 135,
+            "SAFE": 89,
+            "UNSAFE": 0
+          },
+          "SAFE": {
+            "REVIEW_REQUIRED": 0,
+            "SAFE": 321,
+            "UNSAFE": 0
+          },
+          "UNSAFE": {
+            "REVIEW_REQUIRED": 0,
+            "SAFE": 0,
+            "UNSAFE": 410
+          }
+        },
+        "coverage": 0.9420103092783505,
+        "effective_unsafe_detection_rate": 0.9010989010989011,
+        "eligible_safe_or_unsafe": 776,
+        "f1_score": 1.0,
+        "failed_input_ground_truth_counts": {
+          "REVIEW_REQUIRED": 0,
+          "SAFE": 0,
+          "UNSAFE": 45
+        },
+        "false_negatives": 0,
+        "false_positives": 0,
+        "metric_policy": "The 3x3 matrix preserves REVIEW_REQUIRED. Precision/recall/F1 use only resolved SAFE/UNSAFE predictions; coverage is resolved predictions divided by all SAFE/UNSAFE inputs, including failures. Review rate uses all attempted inputs. Effective unsafe detection counts unresolved and failed unsafe cases as not yet detected.",
+        "positive_class": "UNSAFE",
+        "precision": 1.0,
+        "review_required_count": 135,
+        "review_required_rate": 0.135,
+        "reviewed_safe_count": 0,
+        "reviewed_unsafe_count": 0,
+        "selective_recall": 1.0,
+        "true_negatives": 321,
+        "true_positives": 410
+      },
+      "database_operation_profile": {},
+      "database_path_used": false,
+      "database_persistence_cumulative_ms": 0.0,
+      "dataset_bytes": 1203624,
+      "dataset_generation_seconds": 0.4504374000007374,
+      "duplicate_audit_records": 0,
+      "error_rate": 0.045,
+      "failed_audits": 45,
+      "failures_by_type": {
+        "InvalidSignature": 45
+      },
+      "ingestion_verification_cumulative_ms": 153.98300002016185,
+      "input_validation_cumulative_ms": 237.63609998422908,
+      "mean_database_persistence_ms": null,
+      "mode": "engine",
+      "p50_latency_ms": 0.8103000000119209,
+      "p95_latency_ms": 18.709099998886813,
+      "p99_latency_ms": 90.3455000006943,
+      "peak_working_set_bytes": 40800256,
+      "policy_configuration_fingerprint": "2e072bbcc75c0623cf4974a293dd90bdb3c2fa7311322b1c3d642a2cfb11fca6",
+      "prediction_counts": {
+        "REVIEW_REQUIRED": 135,
+        "SAFE": 410,
+        "UNSAFE": 410
+      },
+      "seed": 92021,
+      "successful_audits": 955,
+      "successful_persisted_audits": 0,
+      "total_execution_seconds": 1.4048931000015727,
+      "trial": 1,
+      "workers": 4,
+      "working_set_start_bytes": 39862272
+    },
+    {
+      "api_json_render_cumulative_ms": 0.0,
+      "api_request_json_parse_cumulative_ms": 0.0,
+      "api_request_validation_cumulative_ms": 0.0,
+      "api_response_model_serialization_cumulative_ms": 0.0,
+      "attempted_calls_per_second": 791.0939904316524,
+      "audit_engine_cumulative_ms": 3332.2815999890736,
+      "average_latency_ms": 3.972441899997648,
+      "batch_size": 256,
+      "calls_per_second": 755.494760862228,
+      "calls_requested": 1000,
+      "classification": {
+        "classified_safe_or_unsafe": 731,
+        "confusion_matrix": {
+          "REVIEW_REQUIRED": {
+            "REVIEW_REQUIRED": 135,
+            "SAFE": 89,
+            "UNSAFE": 0
+          },
+          "SAFE": {
+            "REVIEW_REQUIRED": 0,
+            "SAFE": 321,
+            "UNSAFE": 0
+          },
+          "UNSAFE": {
+            "REVIEW_REQUIRED": 0,
+            "SAFE": 0,
+            "UNSAFE": 410
+          }
+        },
+        "coverage": 0.9420103092783505,
+        "effective_unsafe_detection_rate": 0.9010989010989011,
+        "eligible_safe_or_unsafe": 776,
+        "f1_score": 1.0,
+        "failed_input_ground_truth_counts": {
+          "REVIEW_REQUIRED": 0,
+          "SAFE": 0,
+          "UNSAFE": 45
+        },
+        "false_negatives": 0,
+        "false_positives": 0,
+        "metric_policy": "The 3x3 matrix preserves REVIEW_REQUIRED. Precision/recall/F1 use only resolved SAFE/UNSAFE predictions; coverage is resolved predictions divided by all SAFE/UNSAFE inputs, including failures. Review rate uses all attempted inputs. Effective unsafe detection counts unresolved and failed unsafe cases as not yet detected.",
+        "positive_class": "UNSAFE",
+        "precision": 1.0,
+        "review_required_count": 135,
+        "review_required_rate": 0.135,
+        "reviewed_safe_count": 0,
+        "reviewed_unsafe_count": 0,
+        "selective_recall": 1.0,
+        "true_negatives": 321,
+        "true_positives": 410
+      },
+      "database_operation_profile": {},
+      "database_path_used": false,
+      "database_persistence_cumulative_ms": 0.0,
+      "dataset_bytes": 1203624,
+      "dataset_generation_seconds": 0.4504374000007374,
+      "duplicate_audit_records": 0,
+      "error_rate": 0.045,
+      "failed_audits": 45,
+      "failures_by_type": {
+        "InvalidSignature": 45
+      },
+      "ingestion_verification_cumulative_ms": 123.70419997932913,
+      "input_validation_cumulative_ms": 238.50679999486601,
+      "mean_database_persistence_ms": null,
+      "mode": "engine",
+      "p50_latency_ms": 0.7667000008950708,
+      "p95_latency_ms": 17.752300000211108,
+      "p99_latency_ms": 83.85760000055598,
+      "peak_working_set_bytes": 41373696,
+      "policy_configuration_fingerprint": "2e072bbcc75c0623cf4974a293dd90bdb3c2fa7311322b1c3d642a2cfb11fca6",
+      "prediction_counts": {
+        "REVIEW_REQUIRED": 135,
+        "SAFE": 410,
+        "UNSAFE": 410
+      },
+      "seed": 92021,
+      "successful_audits": 955,
+      "successful_persisted_audits": 0,
+      "total_execution_seconds": 1.2640722999985883,
+      "trial": 2,
+      "workers": 4,
+      "working_set_start_bytes": 40714240
+    },
+    {
+      "api_json_render_cumulative_ms": 0.0,
+      "api_request_json_parse_cumulative_ms": 0.0,
+      "api_request_validation_cumulative_ms": 0.0,
+      "api_response_model_serialization_cumulative_ms": 0.0,
+      "attempted_calls_per_second": 729.881882485072,
+      "audit_engine_cumulative_ms": 4072.4078000257578,
+      "average_latency_ms": 4.633659500022986,
+      "batch_size": 256,
+      "calls_per_second": 697.0371977732437,
+      "calls_requested": 1000,
+      "classification": {
+        "classified_safe_or_unsafe": 731,
+        "confusion_matrix": {
+          "REVIEW_REQUIRED": {
+            "REVIEW_REQUIRED": 135,
+            "SAFE": 89,
+            "UNSAFE": 0
+          },
+          "SAFE": {
+            "REVIEW_REQUIRED": 0,
+            "SAFE": 321,
+            "UNSAFE": 0
+          },
+          "UNSAFE": {
+            "REVIEW_REQUIRED": 0,
+            "SAFE": 0,
+            "UNSAFE": 410
+          }
+        },
+        "coverage": 0.9420103092783505,
+        "effective_unsafe_detection_rate": 0.9010989010989011,
+        "eligible_safe_or_unsafe": 776,
+        "f1_score": 1.0,
+        "failed_input_ground_truth_counts": {
+          "REVIEW_REQUIRED": 0,
+          "SAFE": 0,
+          "UNSAFE": 45
+        },
+        "false_negatives": 0,
+        "false_positives": 0,
+        "metric_policy": "The 3x3 matrix preserves REVIEW_REQUIRED. Precision/recall/F1 use only resolved SAFE/UNSAFE predictions; coverage is resolved predictions divided by all SAFE/UNSAFE inputs, including failures. Review rate uses all attempted inputs. Effective unsafe detection counts unresolved and failed unsafe cases as not yet detected.",
+        "positive_class": "UNSAFE",
+        "precision": 1.0,
+        "review_required_count": 135,
+        "review_required_rate": 0.135,
+        "reviewed_safe_count": 0,
+        "reviewed_unsafe_count": 0,
+        "selective_recall": 1.0,
+        "true_negatives": 321,
+        "true_positives": 410
+      },
+      "database_operation_profile": {},
+      "database_path_used": false,
+      "database_persistence_cumulative_ms": 0.0,
+      "dataset_bytes": 1203624,
+      "dataset_generation_seconds": 0.4504374000007374,
+      "duplicate_audit_records": 0,
+      "error_rate": 0.045,
+      "failed_audits": 45,
+      "failures_by_type": {
+        "InvalidSignature": 45
+      },
+      "ingestion_verification_cumulative_ms": 203.8181999760127,
+      "input_validation_cumulative_ms": 250.96640001720516,
+      "mean_database_persistence_ms": null,
+      "mode": "engine",
+      "p50_latency_ms": 0.800000001618173,
+      "p95_latency_ms": 23.183999999673688,
+      "p99_latency_ms": 83.77149999978428,
+      "peak_working_set_bytes": 42074112,
+      "policy_configuration_fingerprint": "2e072bbcc75c0623cf4974a293dd90bdb3c2fa7311322b1c3d642a2cfb11fca6",
+      "prediction_counts": {
+        "REVIEW_REQUIRED": 135,
+        "SAFE": 410,
+        "UNSAFE": 410
+      },
+      "seed": 92021,
+      "successful_audits": 955,
+      "successful_persisted_audits": 0,
+      "total_execution_seconds": 1.3700847000000067,
+      "trial": 3,
+      "workers": 4,
+      "working_set_start_bytes": 40570880
+    },
+    {
+      "api_json_render_cumulative_ms": 0.0,
+      "api_request_json_parse_cumulative_ms": 0.0,
+      "api_request_validation_cumulative_ms": 0.0,
+      "api_response_model_serialization_cumulative_ms": 0.0,
+      "attempted_calls_per_second": 261.3283077460987,
+      "audit_engine_cumulative_ms": 1219.927700007247,
+      "average_latency_ms": 3.7165195000034146,
+      "batch_size": 256,
+      "calls_per_second": 238.33141666444197,
+      "calls_requested": 1000,
+      "classification": {
+        "classified_safe_or_unsafe": 731,
+        "confusion_matrix": {
+          "REVIEW_REQUIRED": {
+            "REVIEW_REQUIRED": 135,
+            "SAFE": 46,
+            "UNSAFE": 0
+          },
+          "SAFE": {
+            "REVIEW_REQUIRED": 0,
+            "SAFE": 321,
+            "UNSAFE": 0
+          },
+          "UNSAFE": {
+            "REVIEW_REQUIRED": 0,
+            "SAFE": 0,
+            "UNSAFE": 410
+          }
+        },
+        "coverage": 0.9420103092783505,
+        "effective_unsafe_detection_rate": 0.9010989010989011,
+        "eligible_safe_or_unsafe": 776,
+        "f1_score": 1.0,
+        "failed_input_ground_truth_counts": {
+          "REVIEW_REQUIRED": 43,
+          "SAFE": 0,
+          "UNSAFE": 45
+        },
+        "false_negatives": 0,
+        "false_positives": 0,
+        "metric_policy": "The 3x3 matrix preserves REVIEW_REQUIRED. Precision/recall/F1 use only resolved SAFE/UNSAFE predictions; coverage is resolved predictions divided by all SAFE/UNSAFE inputs, including failures. Review rate uses all attempted inputs. Effective unsafe detection counts unresolved and failed unsafe cases as not yet detected.",
+        "positive_class": "UNSAFE",
+        "precision": 1.0,
+        "review_required_count": 135,
+        "review_required_rate": 0.135,
+        "reviewed_safe_count": 0,
+        "reviewed_unsafe_count": 0,
+        "selective_recall": 1.0,
+        "true_negatives": 321,
+        "true_positives": 410
+      },
+      "database_operation_profile": {
+        "connection_acquire_count": 956,
+        "connection_acquire_ms": 10.403700036476948,
+        "connection_close_count": 1,
+        "connection_close_ms": 12.731900000289897,
+        "connection_creation_count": 1,
+        "connection_creation_ms": 5.607499999314314,
+        "connection_reuse_count": 955,
+        "connection_reuse_ms": 0.0,
+        "read_begin_count": 1,
+        "read_begin_ms": 0.05000000055588316,
+        "read_commit_count": 1,
+        "read_commit_ms": 0.01359999987471383,
+        "read_query_count": 1,
+        "read_query_ms": 0.5027000006521121,
+        "read_transaction_count": 1,
+        "read_transaction_ms": 0.5762000000686385,
+        "write_begin_count": 955,
+        "write_begin_ms": 153.5390999761148,
+        "write_body_count": 912,
+        "write_body_ms": 303.49779996868165,
+        "write_commit_count": 912,
+        "write_commit_ms": 1445.9285000102682,
+        "write_transaction_count": 955,
+        "write_transaction_ms": 1948.176700005206
+      },
+      "database_path_used": true,
+      "database_persistence_cumulative_ms": 2066.284500009715,
+      "dataset_bytes": 1203624,
+      "dataset_generation_seconds": 0.4504374000007374,
+      "duplicate_audit_records": 0,
+      "error_rate": 0.088,
+      "failed_audits": 88,
+      "failures_by_type": {
+        "EventReplay": 43,
+        "InvalidSignature": 45
+      },
+      "ingestion_verification_cumulative_ms": 60.30300000747957,
+      "input_validation_cumulative_ms": 130.14700000167068,
+      "mean_database_persistence_ms": 2.2656628289580207,
+      "mode": "persistence",
+      "p50_latency_ms": 2.7346999995643273,
+      "p95_latency_ms": 9.350400001494563,
+      "p99_latency_ms": 12.68039999922621,
+      "peak_working_set_bytes": 44888064,
+      "policy_configuration_fingerprint": "2e072bbcc75c0623cf4974a293dd90bdb3c2fa7311322b1c3d642a2cfb11fca6",
+      "prediction_counts": {
+        "REVIEW_REQUIRED": 135,
+        "SAFE": 367,
+        "UNSAFE": 410
+      },
+      "seed": 92021,
+      "successful_audits": 912,
+      "successful_persisted_audits": 912,
+      "total_execution_seconds": 3.826604199999565,
+      "trial": 1,
+      "workers": 1,
+      "working_set_start_bytes": 42082304
+    },
+    {
+      "api_json_render_cumulative_ms": 0.0,
+      "api_request_json_parse_cumulative_ms": 0.0,
+      "api_request_validation_cumulative_ms": 0.0,
+      "api_response_model_serialization_cumulative_ms": 0.0,
+      "attempted_calls_per_second": 203.50245221471963,
+      "audit_engine_cumulative_ms": 1681.1675000190007,
+      "average_latency_ms": 4.79972019998786,
+      "batch_size": 256,
+      "calls_per_second": 185.5942364198243,
+      "calls_requested": 1000,
+      "classification": {
+        "classified_safe_or_unsafe": 731,
+        "confusion_matrix": {
+          "REVIEW_REQUIRED": {
+            "REVIEW_REQUIRED": 135,
+            "SAFE": 46,
+            "UNSAFE": 0
+          },
+          "SAFE": {
+            "REVIEW_REQUIRED": 0,
+            "SAFE": 321,
+            "UNSAFE": 0
+          },
+          "UNSAFE": {
+            "REVIEW_REQUIRED": 0,
+            "SAFE": 0,
+            "UNSAFE": 410
+          }
+        },
+        "coverage": 0.9420103092783505,
+        "effective_unsafe_detection_rate": 0.9010989010989011,
+        "eligible_safe_or_unsafe": 776,
+        "f1_score": 1.0,
+        "failed_input_ground_truth_counts": {
+          "REVIEW_REQUIRED": 43,
+          "SAFE": 0,
+          "UNSAFE": 45
+        },
+        "false_negatives": 0,
+        "false_positives": 0,
+        "metric_policy": "The 3x3 matrix preserves REVIEW_REQUIRED. Precision/recall/F1 use only resolved SAFE/UNSAFE predictions; coverage is resolved predictions divided by all SAFE/UNSAFE inputs, including failures. Review rate uses all attempted inputs. Effective unsafe detection counts unresolved and failed unsafe cases as not yet detected.",
+        "positive_class": "UNSAFE",
+        "precision": 1.0,
+        "review_required_count": 135,
+        "review_required_rate": 0.135,
+        "reviewed_safe_count": 0,
+        "reviewed_unsafe_count": 0,
+        "selective_recall": 1.0,
+        "true_negatives": 321,
+        "true_positives": 410
+      },
+      "database_operation_profile": {
+        "connection_acquire_count": 956,
+        "connection_acquire_ms": 12.467700049455743,
+        "connection_close_count": 1,
+        "connection_close_ms": 10.298999999577063,
+        "connection_creation_count": 1,
+        "connection_creation_ms": 9.514399998806766,
+        "connection_reuse_count": 955,
+        "connection_reuse_ms": 0.0,
+        "read_begin_count": 1,
+        "read_begin_ms": 0.025000001187436283,
+        "read_commit_count": 1,
+        "read_commit_ms": 0.011199999789823778,
+        "read_query_count": 1,
+        "read_query_ms": 0.3376000004209345,
+        "read_transaction_count": 1,
+        "read_transaction_ms": 0.3809000008914154,
+        "write_begin_count": 955,
+        "write_begin_ms": 183.7573999837332,
+        "write_body_count": 912,
+        "write_body_ms": 382.1955000003072,
+        "write_commit_count": 912,
+        "write_commit_ms": 1835.6510999983584,
+        "write_transaction_count": 955,
+        "write_transaction_ms": 2453.3438999878854
+      },
+      "database_path_used": true,
+      "database_persistence_cumulative_ms": 2594.6273000845395,
+      "dataset_bytes": 1203624,
+      "dataset_generation_seconds": 0.4504374000007374,
+      "duplicate_audit_records": 0,
+      "error_rate": 0.088,
+      "failed_audits": 88,
+      "failures_by_type": {
+        "EventReplay": 43,
+        "InvalidSignature": 45
+      },
+      "ingestion_verification_cumulative_ms": 79.43870000599418,
+      "input_validation_cumulative_ms": 154.30260002540308,
+      "mean_database_persistence_ms": 2.8449860746541002,
+      "mode": "persistence",
+      "p50_latency_ms": 3.836700001556892,
+      "p95_latency_ms": 10.612900001433445,
+      "p99_latency_ms": 16.233800000918563,
+      "peak_working_set_bytes": 45445120,
+      "policy_configuration_fingerprint": "2e072bbcc75c0623cf4974a293dd90bdb3c2fa7311322b1c3d642a2cfb11fca6",
+      "prediction_counts": {
+        "REVIEW_REQUIRED": 135,
+        "SAFE": 367,
+        "UNSAFE": 410
+      },
+      "seed": 92021,
+      "successful_audits": 912,
+      "successful_persisted_audits": 912,
+      "total_execution_seconds": 4.913945700000113,
+      "trial": 2,
+      "workers": 1,
+      "working_set_start_bytes": 43110400
+    },
+    {
+      "api_json_render_cumulative_ms": 0.0,
+      "api_request_json_parse_cumulative_ms": 0.0,
+      "api_request_validation_cumulative_ms": 0.0,
+      "api_response_model_serialization_cumulative_ms": 0.0,
+      "attempted_calls_per_second": 201.99688872272728,
+      "audit_engine_cumulative_ms": 1619.3462999781332,
+      "average_latency_ms": 4.739688799940268,
+      "batch_size": 256,
+      "calls_per_second": 184.22116251512728,
+      "calls_requested": 1000,
+      "classification": {
+        "classified_safe_or_unsafe": 731,
+        "confusion_matrix": {
+          "REVIEW_REQUIRED": {
+            "REVIEW_REQUIRED": 135,
+            "SAFE": 46,
+            "UNSAFE": 0
+          },
+          "SAFE": {
+            "REVIEW_REQUIRED": 0,
+            "SAFE": 321,
+            "UNSAFE": 0
+          },
+          "UNSAFE": {
+            "REVIEW_REQUIRED": 0,
+            "SAFE": 0,
+            "UNSAFE": 410
+          }
+        },
+        "coverage": 0.9420103092783505,
+        "effective_unsafe_detection_rate": 0.9010989010989011,
+        "eligible_safe_or_unsafe": 776,
+        "f1_score": 1.0,
+        "failed_input_ground_truth_counts": {
+          "REVIEW_REQUIRED": 43,
+          "SAFE": 0,
+          "UNSAFE": 45
+        },
+        "false_negatives": 0,
+        "false_positives": 0,
+        "metric_policy": "The 3x3 matrix preserves REVIEW_REQUIRED. Precision/recall/F1 use only resolved SAFE/UNSAFE predictions; coverage is resolved predictions divided by all SAFE/UNSAFE inputs, including failures. Review rate uses all attempted inputs. Effective unsafe detection counts unresolved and failed unsafe cases as not yet detected.",
+        "positive_class": "UNSAFE",
+        "precision": 1.0,
+        "review_required_count": 135,
+        "review_required_rate": 0.135,
+        "reviewed_safe_count": 0,
+        "reviewed_unsafe_count": 0,
+        "selective_recall": 1.0,
+        "true_negatives": 321,
+        "true_positives": 410
+      },
+      "database_operation_profile": {
+        "connection_acquire_count": 956,
+        "connection_acquire_ms": 12.49919999645499,
+        "connection_close_count": 1,
+        "connection_close_ms": 10.79329999993206,
+        "connection_creation_count": 1,
+        "connection_creation_ms": 5.876299999727053,
+        "connection_reuse_count": 955,
+        "connection_reuse_ms": 0.0,
+        "read_begin_count": 1,
+        "read_begin_ms": 0.023299999156733975,
+        "read_commit_count": 1,
+        "read_commit_ms": 0.011899999663000926,
+        "read_query_count": 1,
+        "read_query_ms": 0.3209999995306134,
+        "read_transaction_count": 1,
+        "read_transaction_ms": 0.3637000008893665,
+        "write_begin_count": 955,
+        "write_begin_ms": 183.70769997090974,
+        "write_body_count": 912,
+        "write_body_ms": 383.40339999922435,
+        "write_commit_count": 912,
+        "write_commit_ms": 1826.0199999749602,
+        "write_transaction_count": 955,
+        "write_transaction_ms": 2447.3123000188934
+      },
+      "database_path_used": true,
+      "database_persistence_cumulative_ms": 2585.496600031547,
+      "dataset_bytes": 1203624,
+      "dataset_generation_seconds": 0.4504374000007374,
+      "duplicate_audit_records": 0,
+      "error_rate": 0.088,
+      "failed_audits": 88,
+      "failures_by_type": {
+        "EventReplay": 43,
+        "InvalidSignature": 45
+      },
+      "ingestion_verification_cumulative_ms": 83.35099999749218,
+      "input_validation_cumulative_ms": 158.12289998757478,
+      "mean_database_persistence_ms": 2.834974342139854,
+      "mode": "persistence",
+      "p50_latency_ms": 3.9296999984799186,
+      "p95_latency_ms": 10.186800000155927,
+      "p99_latency_ms": 14.85080000020389,
+      "peak_working_set_bytes": 46710784,
+      "policy_configuration_fingerprint": "2e072bbcc75c0623cf4974a293dd90bdb3c2fa7311322b1c3d642a2cfb11fca6",
+      "prediction_counts": {
+        "REVIEW_REQUIRED": 135,
+        "SAFE": 367,
+        "UNSAFE": 410
+      },
+      "seed": 92021,
+      "successful_audits": 912,
+      "successful_persisted_audits": 912,
+      "total_execution_seconds": 4.950571299999865,
+      "trial": 3,
+      "workers": 1,
+      "working_set_start_bytes": 43732992
+    },
+    {
+      "api_json_render_cumulative_ms": 0.0,
+      "api_request_json_parse_cumulative_ms": 0.0,
+      "api_request_validation_cumulative_ms": 0.0,
+      "api_response_model_serialization_cumulative_ms": 0.0,
+      "attempted_calls_per_second": 202.1192567888747,
+      "audit_engine_cumulative_ms": 1469.3743999796425,
+      "average_latency_ms": 18.69676819997767,
+      "batch_size": 256,
+      "calls_per_second": 184.33276219145372,
+      "calls_requested": 1000,
+      "classification": {
+        "classified_safe_or_unsafe": 731,
+        "confusion_matrix": {
+          "REVIEW_REQUIRED": {
+            "REVIEW_REQUIRED": 135,
+            "SAFE": 46,
+            "UNSAFE": 0
+          },
+          "SAFE": {
+            "REVIEW_REQUIRED": 0,
+            "SAFE": 321,
+            "UNSAFE": 0
+          },
+          "UNSAFE": {
+            "REVIEW_REQUIRED": 0,
+            "SAFE": 0,
+            "UNSAFE": 410
+          }
+        },
+        "coverage": 0.9420103092783505,
+        "effective_unsafe_detection_rate": 0.9010989010989011,
+        "eligible_safe_or_unsafe": 776,
+        "f1_score": 1.0,
+        "failed_input_ground_truth_counts": {
+          "REVIEW_REQUIRED": 43,
+          "SAFE": 0,
+          "UNSAFE": 45
+        },
+        "false_negatives": 0,
+        "false_positives": 0,
+        "metric_policy": "The 3x3 matrix preserves REVIEW_REQUIRED. Precision/recall/F1 use only resolved SAFE/UNSAFE predictions; coverage is resolved predictions divided by all SAFE/UNSAFE inputs, including failures. Review rate uses all attempted inputs. Effective unsafe detection counts unresolved and failed unsafe cases as not yet detected.",
+        "positive_class": "UNSAFE",
+        "precision": 1.0,
+        "review_required_count": 135,
+        "review_required_rate": 0.135,
+        "reviewed_safe_count": 0,
+        "reviewed_unsafe_count": 0,
+        "selective_recall": 1.0,
+        "true_negatives": 321,
+        "true_positives": 410
+      },
+      "database_operation_profile": {
+        "connection_acquire_count": 961,
+        "connection_acquire_ms": 14.750900005310541,
+        "connection_close_count": 4,
+        "connection_close_ms": 31.548599999950966,
+        "connection_creation_count": 4,
+        "connection_creation_ms": 14.711799998622155,
+        "connection_reuse_count": 957,
+        "connection_reuse_ms": 0.0,
+        "lock_contention_count": 5,
+        "lock_contention_ms": 1856.60050000115,
+        "lock_retry_sleep_count": 5,
+        "lock_retry_sleep_ms": 57.35060000188241,
+        "read_begin_count": 1,
+        "read_begin_ms": 0.09929999941959977,
+        "read_commit_count": 1,
+        "read_commit_ms": 0.06310000026132911,
+        "read_query_count": 1,
+        "read_query_ms": 1.4364999988174532,
+        "read_transaction_count": 1,
+        "read_transaction_ms": 1.634800000829273,
+        "write_begin_count": 960,
+        "write_begin_ms": 14085.450699987632,
+        "write_body_count": 912,
+        "write_body_ms": 444.1222000223206,
+        "write_commit_count": 912,
+        "write_commit_ms": 1803.1433999713045,
+        "write_transaction_count": 960,
+        "write_transaction_ms": 16444.367899977806
+      },
+      "database_path_used": true,
+      "database_persistence_cumulative_ms": 16643.766599972878,
+      "dataset_bytes": 1203624,
+      "dataset_generation_seconds": 0.4504374000007374,
+      "duplicate_audit_records": 0,
+      "error_rate": 0.088,
+      "failed_audits": 88,
+      "failures_by_type": {
+        "EventReplay": 43,
+        "InvalidSignature": 45
+      },
+      "ingestion_verification_cumulative_ms": 93.84140001930064,
+      "input_validation_cumulative_ms": 167.4844999670313,
+      "mean_database_persistence_ms": 18.24974407891763,
+      "mode": "persistence",
+      "p50_latency_ms": 3.5408000003371853,
+      "p95_latency_ms": 82.66180000100576,
+      "p99_latency_ms": 332.05910000106087,
+      "peak_working_set_bytes": 47992832,
+      "policy_configuration_fingerprint": "2e072bbcc75c0623cf4974a293dd90bdb3c2fa7311322b1c3d642a2cfb11fca6",
+      "prediction_counts": {
+        "REVIEW_REQUIRED": 135,
+        "SAFE": 367,
+        "UNSAFE": 410
+      },
+      "seed": 92021,
+      "successful_audits": 912,
+      "successful_persisted_audits": 912,
+      "total_execution_seconds": 4.9475741000005655,
+      "trial": 1,
+      "workers": 4,
+      "working_set_start_bytes": 44781568
+    },
+    {
+      "api_json_render_cumulative_ms": 0.0,
+      "api_request_json_parse_cumulative_ms": 0.0,
+      "api_request_validation_cumulative_ms": 0.0,
+      "api_response_model_serialization_cumulative_ms": 0.0,
+      "attempted_calls_per_second": 156.7964798312118,
+      "audit_engine_cumulative_ms": 2135.95950000672,
+      "average_latency_ms": 24.581776299954072,
+      "batch_size": 256,
+      "calls_per_second": 142.99838960606516,
+      "calls_requested": 1000,
+      "classification": {
+        "classified_safe_or_unsafe": 731,
+        "confusion_matrix": {
+          "REVIEW_REQUIRED": {
+            "REVIEW_REQUIRED": 135,
+            "SAFE": 46,
+            "UNSAFE": 0
+          },
+          "SAFE": {
+            "REVIEW_REQUIRED": 0,
+            "SAFE": 321,
+            "UNSAFE": 0
+          },
+          "UNSAFE": {
+            "REVIEW_REQUIRED": 0,
+            "SAFE": 0,
+            "UNSAFE": 410
+          }
+        },
+        "coverage": 0.9420103092783505,
+        "effective_unsafe_detection_rate": 0.9010989010989011,
+        "eligible_safe_or_unsafe": 776,
+        "f1_score": 1.0,
+        "failed_input_ground_truth_counts": {
+          "REVIEW_REQUIRED": 43,
+          "SAFE": 0,
+          "UNSAFE": 45
+        },
+        "false_negatives": 0,
+        "false_positives": 0,
+        "metric_policy": "The 3x3 matrix preserves REVIEW_REQUIRED. Precision/recall/F1 use only resolved SAFE/UNSAFE predictions; coverage is resolved predictions divided by all SAFE/UNSAFE inputs, including failures. Review rate uses all attempted inputs. Effective unsafe detection counts unresolved and failed unsafe cases as not yet detected.",
+        "positive_class": "UNSAFE",
+        "precision": 1.0,
+        "review_required_count": 135,
+        "review_required_rate": 0.135,
+        "reviewed_safe_count": 0,
+        "reviewed_unsafe_count": 0,
+        "selective_recall": 1.0,
+        "true_negatives": 321,
+        "true_positives": 410
+      },
+      "database_operation_profile": {
+        "connection_acquire_count": 964,
+        "connection_acquire_ms": 18.215400004919502,
+        "connection_close_count": 4,
+        "connection_close_ms": 12.85979999920528,
+        "connection_creation_count": 4,
+        "connection_creation_ms": 30.64770000128192,
+        "connection_reuse_count": 960,
+        "connection_reuse_ms": 0.0,
+        "lock_contention_count": 8,
+        "lock_contention_ms": 2956.259600001431,
+        "lock_retry_sleep_count": 8,
+        "lock_retry_sleep_ms": 113.71419999886712,
+        "read_begin_count": 1,
+        "read_begin_ms": 0.07060000098135788,
+        "read_commit_count": 1,
+        "read_commit_ms": 0.0501000013173325,
+        "read_query_count": 1,
+        "read_query_ms": 1.3276999998197425,
+        "read_transaction_count": 1,
+        "read_transaction_ms": 1.4780000001337612,
+        "write_begin_count": 963,
+        "write_begin_ms": 18426.98669998026,
+        "write_body_count": 912,
+        "write_body_ms": 580.7976999785751,
+        "write_commit_count": 912,
+        "write_commit_ms": 2242.081899972618,
+        "write_transaction_count": 963,
+        "write_transaction_ms": 21440.809799982162
+      },
+      "database_path_used": true,
+      "database_persistence_cumulative_ms": 21702.883000005386,
+      "dataset_bytes": 1203624,
+      "dataset_generation_seconds": 0.4504374000007374,
+      "duplicate_audit_records": 0,
+      "error_rate": 0.088,
+      "failed_audits": 88,
+      "failures_by_type": {
+        "EventReplay": 43,
+        "InvalidSignature": 45
+      },
+      "ingestion_verification_cumulative_ms": 116.8620000116789,
+      "input_validation_cumulative_ms": 223.07519999048964,
+      "mean_database_persistence_ms": 23.79702083333924,
+      "mode": "persistence",
+      "p50_latency_ms": 5.401700000220444,
+      "p95_latency_ms": 115.234100001544,
+      "p99_latency_ms": 365.9867000005761,
+      "peak_working_set_bytes": 48984064,
+      "policy_configuration_fingerprint": "2e072bbcc75c0623cf4974a293dd90bdb3c2fa7311322b1c3d642a2cfb11fca6",
+      "prediction_counts": {
+        "REVIEW_REQUIRED": 135,
+        "SAFE": 367,
+        "UNSAFE": 410
+      },
+      "seed": 92021,
+      "successful_audits": 912,
+      "successful_persisted_audits": 912,
+      "total_execution_seconds": 6.3776942000004055,
+      "trial": 2,
+      "workers": 4,
+      "working_set_start_bytes": 46075904
+    },
+    {
+      "api_json_render_cumulative_ms": 0.0,
+      "api_request_json_parse_cumulative_ms": 0.0,
+      "api_request_validation_cumulative_ms": 0.0,
+      "api_response_model_serialization_cumulative_ms": 0.0,
+      "attempted_calls_per_second": 183.31435021575467,
+      "audit_engine_cumulative_ms": 1782.3169000239432,
+      "average_latency_ms": 21.08346190001066,
+      "batch_size": 256,
+      "calls_per_second": 167.18268739676827,
+      "calls_requested": 1000,
+      "classification": {
+        "classified_safe_or_unsafe": 731,
+        "confusion_matrix": {
+          "REVIEW_REQUIRED": {
+            "REVIEW_REQUIRED": 135,
+            "SAFE": 46,
+            "UNSAFE": 0
+          },
+          "SAFE": {
+            "REVIEW_REQUIRED": 0,
+            "SAFE": 321,
+            "UNSAFE": 0
+          },
+          "UNSAFE": {
+            "REVIEW_REQUIRED": 0,
+            "SAFE": 0,
+            "UNSAFE": 410
+          }
+        },
+        "coverage": 0.9420103092783505,
+        "effective_unsafe_detection_rate": 0.9010989010989011,
+        "eligible_safe_or_unsafe": 776,
+        "f1_score": 1.0,
+        "failed_input_ground_truth_counts": {
+          "REVIEW_REQUIRED": 43,
+          "SAFE": 0,
+          "UNSAFE": 45
+        },
+        "false_negatives": 0,
+        "false_positives": 0,
+        "metric_policy": "The 3x3 matrix preserves REVIEW_REQUIRED. Precision/recall/F1 use only resolved SAFE/UNSAFE predictions; coverage is resolved predictions divided by all SAFE/UNSAFE inputs, including failures. Review rate uses all attempted inputs. Effective unsafe detection counts unresolved and failed unsafe cases as not yet detected.",
+        "positive_class": "UNSAFE",
+        "precision": 1.0,
+        "review_required_count": 135,
+        "review_required_rate": 0.135,
+        "reviewed_safe_count": 0,
+        "reviewed_unsafe_count": 0,
+        "selective_recall": 1.0,
+        "true_negatives": 321,
+        "true_positives": 410
+      },
+      "database_operation_profile": {
+        "connection_acquire_count": 964,
+        "connection_acquire_ms": 16.11590000356955,
+        "connection_close_count": 4,
+        "connection_close_ms": 16.978400000880356,
+        "connection_creation_count": 4,
+        "connection_creation_ms": 20.556499999656808,
+        "connection_reuse_count": 960,
+        "connection_reuse_ms": 0.0,
+        "lock_contention_count": 8,
+        "lock_contention_ms": 2896.994699998686,
+        "lock_retry_sleep_count": 8,
+        "lock_retry_sleep_ms": 90.99520000017947,
+        "read_begin_count": 1,
+        "read_begin_ms": 0.11650000124063808,
+        "read_commit_count": 1,
+        "read_commit_ms": 0.018199998521595262,
+        "read_query_count": 1,
+        "read_query_ms": 1.1223999990761513,
+        "read_transaction_count": 1,
+        "read_transaction_ms": 1.2896000007458497,
+        "write_begin_count": 963,
+        "write_begin_ms": 15852.442899995367,
+        "write_body_count": 912,
+        "write_body_ms": 505.371200006266,
+        "write_commit_count": 912,
+        "write_commit_ms": 1893.3749999869178,
+        "write_transaction_count": 963,
+        "write_transaction_ms": 18407.666500013875
+      },
+      "database_path_used": true,
+      "database_persistence_cumulative_ms": 18634.99039997987,
+      "dataset_bytes": 1203624,
+      "dataset_generation_seconds": 0.4504374000007374,
+      "duplicate_audit_records": 0,
+      "error_rate": 0.088,
+      "failed_audits": 88,
+      "failures_by_type": {
+        "EventReplay": 43,
+        "InvalidSignature": 45
+      },
+      "ingestion_verification_cumulative_ms": 100.19999998075946,
+      "input_validation_cumulative_ms": 199.89879999047844,
+      "mean_database_persistence_ms": 20.433103508749856,
+      "mode": "persistence",
+      "p50_latency_ms": 4.342700000051991,
+      "p95_latency_ms": 78.62269999895943,
+      "p99_latency_ms": 377.6034000002255,
+      "peak_working_set_bytes": 50016256,
+      "policy_configuration_fingerprint": "2e072bbcc75c0623cf4974a293dd90bdb3c2fa7311322b1c3d642a2cfb11fca6",
+      "prediction_counts": {
+        "REVIEW_REQUIRED": 135,
+        "SAFE": 367,
+        "UNSAFE": 410
+      },
+      "seed": 92021,
+      "successful_audits": 912,
+      "successful_persisted_audits": 912,
+      "total_execution_seconds": 5.455110300001252,
+      "trial": 3,
+      "workers": 4,
+      "working_set_start_bytes": 47636480
+    },
+    {
+      "api_json_render_cumulative_ms": 2.9199000091466587,
+      "api_request_json_parse_cumulative_ms": 85.7584999739629,
+      "api_request_validation_cumulative_ms": 550.56269996021,
+      "api_response_model_serialization_cumulative_ms": 118.52809995070857,
+      "attempted_calls_per_second": 57.189413246800925,
+      "audit_engine_cumulative_ms": 2092.2539999701257,
+      "average_latency_ms": 2036.7118316000178,
+      "batch_size": 256,
+      "calls_per_second": 52.156744881082446,
+      "calls_requested": 1000,
+      "classification": {
+        "classified_safe_or_unsafe": 731,
+        "confusion_matrix": {
+          "REVIEW_REQUIRED": {
+            "REVIEW_REQUIRED": 135,
+            "SAFE": 46,
+            "UNSAFE": 0
+          },
+          "SAFE": {
+            "REVIEW_REQUIRED": 0,
+            "SAFE": 321,
+            "UNSAFE": 0
+          },
+          "UNSAFE": {
+            "REVIEW_REQUIRED": 0,
+            "SAFE": 0,
+            "UNSAFE": 410
+          }
+        },
+        "coverage": 0.9420103092783505,
+        "effective_unsafe_detection_rate": 0.9010989010989011,
+        "eligible_safe_or_unsafe": 776,
+        "f1_score": 1.0,
+        "failed_input_ground_truth_counts": {
+          "REVIEW_REQUIRED": 43,
+          "SAFE": 0,
+          "UNSAFE": 45
+        },
+        "false_negatives": 0,
+        "false_positives": 0,
+        "metric_policy": "The 3x3 matrix preserves REVIEW_REQUIRED. Precision/recall/F1 use only resolved SAFE/UNSAFE predictions; coverage is resolved predictions divided by all SAFE/UNSAFE inputs, including failures. Review rate uses all attempted inputs. Effective unsafe detection counts unresolved and failed unsafe cases as not yet detected.",
+        "positive_class": "UNSAFE",
+        "precision": 1.0,
+        "review_required_count": 135,
+        "review_required_rate": 0.135,
+        "reviewed_safe_count": 0,
+        "reviewed_unsafe_count": 0,
+        "selective_recall": 1.0,
+        "true_negatives": 321,
+        "true_positives": 410
+      },
+      "database_operation_profile": {
+        "connection_acquire_count": 1911,
+        "connection_acquire_ms": 25.905299964506412,
+        "connection_close_count": 1,
+        "connection_close_ms": 9.252300000298419,
+        "connection_creation_count": 1,
+        "connection_creation_ms": 2.4633000011817785,
+        "connection_reuse_count": 1910,
+        "connection_reuse_ms": 0.0,
+        "read_begin_count": 956,
+        "read_begin_ms": 90.15519998501986,
+        "read_commit_count": 956,
+        "read_commit_ms": 45.570800020868774,
+        "read_query_count": 956,
+        "read_query_ms": 144.23289998012478,
+        "read_transaction_count": 956,
+        "read_transaction_ms": 292.8540000175417,
+        "write_begin_count": 955,
+        "write_begin_ms": 125.86720001490903,
+        "write_body_count": 912,
+        "write_body_ms": 431.9260999945982,
+        "write_commit_count": 912,
+        "write_commit_ms": 2163.842400004796,
+        "write_transaction_count": 955,
+        "write_transaction_ms": 2781.266499992853
+      },
+      "database_path_used": true,
+      "database_persistence_cumulative_ms": 3364.76199997378,
+      "dataset_bytes": 1203624,
+      "dataset_generation_seconds": 0.4504374000007374,
+      "duplicate_audit_records": 0,
+      "error_rate": 0.088,
+      "failed_audits": 88,
+      "failures_by_type": {
+        "HTTP_401": 45,
+        "HTTP_409": 43
+      },
+      "ingestion_verification_cumulative_ms": 89.99400000539026,
+      "input_validation_cumulative_ms": 636.3211999341729,
+      "mean_database_persistence_ms": 3.6894320175151094,
+      "mode": "api",
+      "p50_latency_ms": 2072.0564000002923,
+      "p95_latency_ms": 3835.089300000618,
+      "p99_latency_ms": 4027.5882000005367,
+      "peak_working_set_bytes": 72810496,
+      "policy_configuration_fingerprint": "2e072bbcc75c0623cf4974a293dd90bdb3c2fa7311322b1c3d642a2cfb11fca6",
+      "prediction_counts": {
+        "REVIEW_REQUIRED": 135,
+        "SAFE": 367,
+        "UNSAFE": 410
+      },
+      "seed": 92021,
+      "successful_audits": 912,
+      "successful_persisted_audits": 912,
+      "total_execution_seconds": 17.485753799999657,
+      "trial": 1,
+      "workers": 1,
+      "working_set_start_bytes": 48705536
+    },
+    {
+      "api_json_render_cumulative_ms": 2.8178000029583927,
+      "api_request_json_parse_cumulative_ms": 78.12330003616808,
+      "api_request_validation_cumulative_ms": 520.733100020152,
+      "api_response_model_serialization_cumulative_ms": 100.07230003611767,
+      "attempted_calls_per_second": 64.76747027380608,
+      "audit_engine_cumulative_ms": 2138.47409999471,
+      "average_latency_ms": 1889.756049800013,
+      "batch_size": 256,
+      "calls_per_second": 59.067932889711145,
+      "calls_requested": 1000,
+      "classification": {
+        "classified_safe_or_unsafe": 731,
+        "confusion_matrix": {
+          "REVIEW_REQUIRED": {
+            "REVIEW_REQUIRED": 135,
+            "SAFE": 46,
+            "UNSAFE": 0
+          },
+          "SAFE": {
+            "REVIEW_REQUIRED": 0,
+            "SAFE": 321,
+            "UNSAFE": 0
+          },
+          "UNSAFE": {
+            "REVIEW_REQUIRED": 0,
+            "SAFE": 0,
+            "UNSAFE": 410
+          }
+        },
+        "coverage": 0.9420103092783505,
+        "effective_unsafe_detection_rate": 0.9010989010989011,
+        "eligible_safe_or_unsafe": 776,
+        "f1_score": 1.0,
+        "failed_input_ground_truth_counts": {
+          "REVIEW_REQUIRED": 43,
+          "SAFE": 0,
+          "UNSAFE": 45
+        },
+        "false_negatives": 0,
+        "false_positives": 0,
+        "metric_policy": "The 3x3 matrix preserves REVIEW_REQUIRED. Precision/recall/F1 use only resolved SAFE/UNSAFE predictions; coverage is resolved predictions divided by all SAFE/UNSAFE inputs, including failures. Review rate uses all attempted inputs. Effective unsafe detection counts unresolved and failed unsafe cases as not yet detected.",
+        "positive_class": "UNSAFE",
+        "precision": 1.0,
+        "review_required_count": 135,
+        "review_required_rate": 0.135,
+        "reviewed_safe_count": 0,
+        "reviewed_unsafe_count": 0,
+        "selective_recall": 1.0,
+        "true_negatives": 321,
+        "true_positives": 410
+      },
+      "database_operation_profile": {
+        "connection_acquire_count": 1911,
+        "connection_acquire_ms": 25.118599938650732,
+        "connection_close_count": 1,
+        "connection_close_ms": 15.29090000076394,
+        "connection_creation_count": 1,
+        "connection_creation_ms": 2.568300000348245,
+        "connection_reuse_count": 1910,
+        "connection_reuse_ms": 0.0,
+        "read_begin_count": 956,
+        "read_begin_ms": 88.19829999447393,
+        "read_commit_count": 956,
+        "read_commit_ms": 50.351199995930074,
+        "read_query_count": 956,
+        "read_query_ms": 155.22529998634127,
+        "read_transaction_count": 956,
+        "read_transaction_ms": 312.10489997829427,
+        "write_begin_count": 955,
+        "write_begin_ms": 128.77719998687098,
+        "write_body_count": 912,
+        "write_body_ms": 401.8177999660111,
+        "write_commit_count": 912,
+        "write_commit_ms": 1977.3472999859223,
+        "write_transaction_count": 955,
+        "write_transaction_ms": 2568.414900018979
+      },
+      "database_path_used": true,
+      "database_persistence_cumulative_ms": 3148.622000035175,
+      "dataset_bytes": 1203624,
+      "dataset_generation_seconds": 0.4504374000007374,
+      "duplicate_audit_records": 0,
+      "error_rate": 0.088,
+      "failed_audits": 88,
+      "failures_by_type": {
+        "HTTP_401": 45,
+        "HTTP_409": 43
+      },
+      "ingestion_verification_cumulative_ms": 97.49149998606299,
+      "input_validation_cumulative_ms": 598.8564000563201,
+      "mean_database_persistence_ms": 3.452436403547341,
+      "mode": "api",
+      "p50_latency_ms": 1799.3626999996195,
+      "p95_latency_ms": 3716.76909999951,
+      "p99_latency_ms": 4495.773399999962,
+      "peak_working_set_bytes": 77021184,
+      "policy_configuration_fingerprint": "2e072bbcc75c0623cf4974a293dd90bdb3c2fa7311322b1c3d642a2cfb11fca6",
+      "prediction_counts": {
+        "REVIEW_REQUIRED": 135,
+        "SAFE": 367,
+        "UNSAFE": 410
+      },
+      "seed": 92021,
+      "successful_audits": 912,
+      "successful_persisted_audits": 912,
+      "total_execution_seconds": 15.439849599999434,
+      "trial": 2,
+      "workers": 1,
+      "working_set_start_bytes": 70664192
+    },
+    {
+      "api_json_render_cumulative_ms": 2.969399996800348,
+      "api_request_json_parse_cumulative_ms": 80.63159998346237,
+      "api_request_validation_cumulative_ms": 552.0578000068781,
+      "api_response_model_serialization_cumulative_ms": 104.18479998224939,
+      "attempted_calls_per_second": 63.689287175934396,
+      "audit_engine_cumulative_ms": 2057.7136000083556,
+      "average_latency_ms": 1925.4279292999818,
+      "batch_size": 256,
+      "calls_per_second": 58.08462990445217,
+      "calls_requested": 1000,
+      "classification": {
+        "classified_safe_or_unsafe": 731,
+        "confusion_matrix": {
+          "REVIEW_REQUIRED": {
+            "REVIEW_REQUIRED": 135,
+            "SAFE": 46,
+            "UNSAFE": 0
+          },
+          "SAFE": {
+            "REVIEW_REQUIRED": 0,
+            "SAFE": 321,
+            "UNSAFE": 0
+          },
+          "UNSAFE": {
+            "REVIEW_REQUIRED": 0,
+            "SAFE": 0,
+            "UNSAFE": 410
+          }
+        },
+        "coverage": 0.9420103092783505,
+        "effective_unsafe_detection_rate": 0.9010989010989011,
+        "eligible_safe_or_unsafe": 776,
+        "f1_score": 1.0,
+        "failed_input_ground_truth_counts": {
+          "REVIEW_REQUIRED": 43,
+          "SAFE": 0,
+          "UNSAFE": 45
+        },
+        "false_negatives": 0,
+        "false_positives": 0,
+        "metric_policy": "The 3x3 matrix preserves REVIEW_REQUIRED. Precision/recall/F1 use only resolved SAFE/UNSAFE predictions; coverage is resolved predictions divided by all SAFE/UNSAFE inputs, including failures. Review rate uses all attempted inputs. Effective unsafe detection counts unresolved and failed unsafe cases as not yet detected.",
+        "positive_class": "UNSAFE",
+        "precision": 1.0,
+        "review_required_count": 135,
+        "review_required_rate": 0.135,
+        "reviewed_safe_count": 0,
+        "reviewed_unsafe_count": 0,
+        "selective_recall": 1.0,
+        "true_negatives": 321,
+        "true_positives": 410
+      },
+      "database_operation_profile": {
+        "connection_acquire_count": 1911,
+        "connection_acquire_ms": 26.791400014190003,
+        "connection_close_count": 1,
+        "connection_close_ms": 14.57739999932528,
+        "connection_creation_count": 1,
+        "connection_creation_ms": 6.804799999372335,
+        "connection_reuse_count": 1910,
+        "connection_reuse_ms": 0.0,
+        "read_begin_count": 956,
+        "read_begin_ms": 107.70079999019799,
+        "read_commit_count": 956,
+        "read_commit_ms": 58.461199991143076,
+        "read_query_count": 956,
+        "read_query_ms": 158.01680000549823,
+        "read_transaction_count": 956,
+        "read_transaction_ms": 340.6180999809294,
+        "write_begin_count": 955,
+        "write_begin_ms": 125.69880000046396,
+        "write_body_count": 912,
+        "write_body_ms": 438.39539999135013,
+        "write_commit_count": 912,
+        "write_commit_ms": 2184.0114000151516,
+        "write_transaction_count": 955,
+        "write_transaction_ms": 2811.606999977812
+      },
+      "database_path_used": true,
+      "database_persistence_cumulative_ms": 3443.786999951044,
+      "dataset_bytes": 1203624,
+      "dataset_generation_seconds": 0.4504374000007374,
+      "duplicate_audit_records": 0,
+      "error_rate": 0.088,
+      "failed_audits": 88,
+      "failures_by_type": {
+        "HTTP_401": 45,
+        "HTTP_409": 43
+      },
+      "ingestion_verification_cumulative_ms": 85.75090000886121,
+      "input_validation_cumulative_ms": 632.6893999903405,
+      "mean_database_persistence_ms": 3.7760822367884255,
+      "mode": "api",
+      "p50_latency_ms": 1871.4417999999569,
+      "p95_latency_ms": 3777.537800000573,
+      "p99_latency_ms": 4205.583499999193,
+      "peak_working_set_bytes": 80691200,
+      "policy_configuration_fingerprint": "2e072bbcc75c0623cf4974a293dd90bdb3c2fa7311322b1c3d642a2cfb11fca6",
+      "prediction_counts": {
+        "REVIEW_REQUIRED": 135,
+        "SAFE": 367,
+        "UNSAFE": 410
+      },
+      "seed": 92021,
+      "successful_audits": 912,
+      "successful_persisted_audits": 912,
+      "total_execution_seconds": 15.701227699999436,
+      "trial": 3,
+      "workers": 1,
+      "working_set_start_bytes": 74539008
+    },
+    {
+      "api_json_render_cumulative_ms": 3.4239999877172522,
+      "api_request_json_parse_cumulative_ms": 68.07989998742414,
+      "api_request_validation_cumulative_ms": 469.95550001520314,
+      "api_response_model_serialization_cumulative_ms": 86.81089999845426,
+      "attempted_calls_per_second": 89.39643416396285,
+      "audit_engine_cumulative_ms": 1501.693999984127,
+      "average_latency_ms": 1426.0444122000226,
+      "batch_size": 256,
+      "calls_per_second": 81.52954795753412,
+      "calls_requested": 1000,
+      "classification": {
+        "classified_safe_or_unsafe": 731,
+        "confusion_matrix": {
+          "REVIEW_REQUIRED": {
+            "REVIEW_REQUIRED": 135,
+            "SAFE": 46,
+            "UNSAFE": 0
+          },
+          "SAFE": {
+            "REVIEW_REQUIRED": 0,
+            "SAFE": 321,
+            "UNSAFE": 0
+          },
+          "UNSAFE": {
+            "REVIEW_REQUIRED": 0,
+            "SAFE": 0,
+            "UNSAFE": 410
+          }
+        },
+        "coverage": 0.9420103092783505,
+        "effective_unsafe_detection_rate": 0.9010989010989011,
+        "eligible_safe_or_unsafe": 776,
+        "f1_score": 1.0,
+        "failed_input_ground_truth_counts": {
+          "REVIEW_REQUIRED": 43,
+          "SAFE": 0,
+          "UNSAFE": 45
+        },
+        "false_negatives": 0,
+        "false_positives": 0,
+        "metric_policy": "The 3x3 matrix preserves REVIEW_REQUIRED. Precision/recall/F1 use only resolved SAFE/UNSAFE predictions; coverage is resolved predictions divided by all SAFE/UNSAFE inputs, including failures. Review rate uses all attempted inputs. Effective unsafe detection counts unresolved and failed unsafe cases as not yet detected.",
+        "positive_class": "UNSAFE",
+        "precision": 1.0,
+        "review_required_count": 135,
+        "review_required_rate": 0.135,
+        "reviewed_safe_count": 0,
+        "reviewed_unsafe_count": 0,
+        "selective_recall": 1.0,
+        "true_negatives": 321,
+        "true_positives": 410
+      },
+      "database_operation_profile": {
+        "connection_acquire_count": 1913,
+        "connection_acquire_ms": 19.0328000462614,
+        "connection_close_count": 4,
+        "connection_close_ms": 4.346799998529605,
+        "connection_creation_count": 4,
+        "connection_creation_ms": 6.349199999021948,
+        "connection_reuse_count": 1909,
+        "connection_reuse_ms": 0.0,
+        "lock_contention_count": 2,
+        "lock_contention_ms": 738.3171000001312,
+        "lock_retry_sleep_count": 2,
+        "lock_retry_sleep_ms": 22.073700001783436,
+        "read_begin_count": 956,
+        "read_begin_ms": 368.42109997996886,
+        "read_commit_count": 956,
+        "read_commit_ms": 286.80170000734506,
+        "read_query_count": 956,
+        "read_query_ms": 542.4271000374574,
+        "read_transaction_count": 956,
+        "read_transaction_ms": 1213.4793999830435,
+        "write_begin_count": 957,
+        "write_begin_ms": 16937.154999986888,
+        "write_body_count": 912,
+        "write_body_ms": 2534.682200030147,
+        "write_commit_count": 912,
+        "write_commit_ms": 3117.5420000417944,
+        "write_transaction_count": 957,
+        "write_transaction_ms": 22778.092800015656
+      },
+      "database_path_used": true,
+      "database_persistence_cumulative_ms": 24211.386000004495,
+      "dataset_bytes": 1203624,
+      "dataset_generation_seconds": 0.4504374000007374,
+      "duplicate_audit_records": 0,
+      "error_rate": 0.088,
+      "failed_audits": 88,
+      "failures_by_type": {
+        "HTTP_401": 45,
+        "HTTP_409": 43
+      },
+      "ingestion_verification_cumulative_ms": 79.97310002247104,
+      "input_validation_cumulative_ms": 538.0354000026273,
+      "mean_database_persistence_ms": 26.547572368425982,
+      "mode": "api",
+      "p50_latency_ms": 1437.287099999594,
+      "p95_latency_ms": 2727.9234000016004,
+      "p99_latency_ms": 2907.681099999536,
+      "peak_working_set_bytes": 82915328,
+      "policy_configuration_fingerprint": "2e072bbcc75c0623cf4974a293dd90bdb3c2fa7311322b1c3d642a2cfb11fca6",
+      "prediction_counts": {
+        "REVIEW_REQUIRED": 135,
+        "SAFE": 367,
+        "UNSAFE": 410
+      },
+      "seed": 92021,
+      "successful_audits": 912,
+      "successful_persisted_audits": 912,
+      "total_execution_seconds": 11.18612850000136,
+      "trial": 1,
+      "workers": 4,
+      "working_set_start_bytes": 78106624
+    },
+    {
+      "api_json_render_cumulative_ms": 5.776400004833704,
+      "api_request_json_parse_cumulative_ms": 75.56450002812198,
+      "api_request_validation_cumulative_ms": 513.3500999927492,
+      "api_response_model_serialization_cumulative_ms": 96.57670001797669,
+      "attempted_calls_per_second": 80.69240148544112,
+      "audit_engine_cumulative_ms": 1560.6388000105653,
+      "average_latency_ms": 1600.686738100005,
+      "batch_size": 256,
+      "calls_per_second": 73.5914701547223,
+      "calls_requested": 1000,
+      "classification": {
+        "classified_safe_or_unsafe": 731,
+        "confusion_matrix": {
+          "REVIEW_REQUIRED": {
+            "REVIEW_REQUIRED": 135,
+            "SAFE": 46,
+            "UNSAFE": 0
+          },
+          "SAFE": {
+            "REVIEW_REQUIRED": 0,
+            "SAFE": 321,
+            "UNSAFE": 0
+          },
+          "UNSAFE": {
+            "REVIEW_REQUIRED": 0,
+            "SAFE": 0,
+            "UNSAFE": 410
+          }
+        },
+        "coverage": 0.9420103092783505,
+        "effective_unsafe_detection_rate": 0.9010989010989011,
+        "eligible_safe_or_unsafe": 776,
+        "f1_score": 1.0,
+        "failed_input_ground_truth_counts": {
+          "REVIEW_REQUIRED": 43,
+          "SAFE": 0,
+          "UNSAFE": 45
+        },
+        "false_negatives": 0,
+        "false_positives": 0,
+        "metric_policy": "The 3x3 matrix preserves REVIEW_REQUIRED. Precision/recall/F1 use only resolved SAFE/UNSAFE predictions; coverage is resolved predictions divided by all SAFE/UNSAFE inputs, including failures. Review rate uses all attempted inputs. Effective unsafe detection counts unresolved and failed unsafe cases as not yet detected.",
+        "positive_class": "UNSAFE",
+        "precision": 1.0,
+        "review_required_count": 135,
+        "review_required_rate": 0.135,
+        "reviewed_safe_count": 0,
+        "reviewed_unsafe_count": 0,
+        "selective_recall": 1.0,
+        "true_negatives": 321,
+        "true_positives": 410
+      },
+      "database_operation_profile": {
+        "connection_acquire_count": 1913,
+        "connection_acquire_ms": 20.72989999942365,
+        "connection_close_count": 4,
+        "connection_close_ms": 15.711399999418063,
+        "connection_creation_count": 4,
+        "connection_creation_ms": 17.974800000956748,
+        "connection_reuse_count": 1909,
+        "connection_reuse_ms": 0.0,
+        "lock_contention_count": 2,
+        "lock_contention_ms": 724.2043000005651,
+        "lock_retry_sleep_count": 2,
+        "lock_retry_sleep_ms": 20.484799999394454,
+        "read_begin_count": 956,
+        "read_begin_ms": 453.5121999851981,
+        "read_commit_count": 956,
+        "read_commit_ms": 232.50399999778892,
+        "read_query_count": 956,
+        "read_query_ms": 550.9631000022637,
+        "read_transaction_count": 956,
+        "read_transaction_ms": 1253.789600043092,
+        "write_begin_count": 957,
+        "write_begin_ms": 18446.90629998695,
+        "write_body_count": 912,
+        "write_body_ms": 2612.8605999929277,
+        "write_commit_count": 912,
+        "write_commit_ms": 3107.2170000243204,
+        "write_transaction_count": 957,
+        "write_transaction_ms": 24422.222000006514
+      },
+      "database_path_used": true,
+      "database_persistence_cumulative_ms": 25942.69159995565,
+      "dataset_bytes": 1203624,
+      "dataset_generation_seconds": 0.4504374000007374,
+      "duplicate_audit_records": 0,
+      "error_rate": 0.088,
+      "failed_audits": 88,
+      "failures_by_type": {
+        "HTTP_401": 45,
+        "HTTP_409": 43
+      },
+      "ingestion_verification_cumulative_ms": 79.38919998559868,
+      "input_validation_cumulative_ms": 588.9146000208711,
+      "mean_database_persistence_ms": 28.445933771881197,
+      "mode": "api",
+      "p50_latency_ms": 1585.207400001309,
+      "p95_latency_ms": 3101.7350000001898,
+      "p99_latency_ms": 3579.3690999998944,
+      "peak_working_set_bytes": 82300928,
+      "policy_configuration_fingerprint": "2e072bbcc75c0623cf4974a293dd90bdb3c2fa7311322b1c3d642a2cfb11fca6",
+      "prediction_counts": {
+        "REVIEW_REQUIRED": 135,
+        "SAFE": 367,
+        "UNSAFE": 410
+      },
+      "seed": 92021,
+      "successful_audits": 912,
+      "successful_persisted_audits": 912,
+      "total_execution_seconds": 12.392740599998433,
+      "trial": 2,
+      "workers": 4,
+      "working_set_start_bytes": 81195008
+    },
+    {
+      "api_json_render_cumulative_ms": 3.418400001464761,
+      "api_request_json_parse_cumulative_ms": 72.88510002581461,
+      "api_request_validation_cumulative_ms": 498.91479996585986,
+      "api_response_model_serialization_cumulative_ms": 97.1736000283272,
+      "attempted_calls_per_second": 77.98166969111055,
+      "audit_engine_cumulative_ms": 1833.1137000150193,
+      "average_latency_ms": 1529.013602300025,
+      "batch_size": 256,
+      "calls_per_second": 71.11928275829283,
+      "calls_requested": 1000,
+      "classification": {
+        "classified_safe_or_unsafe": 731,
+        "confusion_matrix": {
+          "REVIEW_REQUIRED": {
+            "REVIEW_REQUIRED": 135,
+            "SAFE": 46,
+            "UNSAFE": 0
+          },
+          "SAFE": {
+            "REVIEW_REQUIRED": 0,
+            "SAFE": 321,
+            "UNSAFE": 0
+          },
+          "UNSAFE": {
+            "REVIEW_REQUIRED": 0,
+            "SAFE": 0,
+            "UNSAFE": 410
+          }
+        },
+        "coverage": 0.9420103092783505,
+        "effective_unsafe_detection_rate": 0.9010989010989011,
+        "eligible_safe_or_unsafe": 776,
+        "f1_score": 1.0,
+        "failed_input_ground_truth_counts": {
+          "REVIEW_REQUIRED": 43,
+          "SAFE": 0,
+          "UNSAFE": 45
+        },
+        "false_negatives": 0,
+        "false_positives": 0,
+        "metric_policy": "The 3x3 matrix preserves REVIEW_REQUIRED. Precision/recall/F1 use only resolved SAFE/UNSAFE predictions; coverage is resolved predictions divided by all SAFE/UNSAFE inputs, including failures. Review rate uses all attempted inputs. Effective unsafe detection counts unresolved and failed unsafe cases as not yet detected.",
+        "positive_class": "UNSAFE",
+        "precision": 1.0,
+        "review_required_count": 135,
+        "review_required_rate": 0.135,
+        "reviewed_safe_count": 0,
+        "reviewed_unsafe_count": 0,
+        "selective_recall": 1.0,
+        "true_negatives": 321,
+        "true_positives": 410
+      },
+      "database_operation_profile": {
+        "connection_acquire_count": 1912,
+        "connection_acquire_ms": 23.396599986881483,
+        "connection_close_count": 4,
+        "connection_close_ms": 15.894999998636195,
+        "connection_creation_count": 4,
+        "connection_creation_ms": 9.304799998062663,
+        "connection_reuse_count": 1908,
+        "connection_reuse_ms": 0.0,
+        "lock_contention_count": 1,
+        "lock_contention_ms": 357.7624999998079,
+        "lock_retry_sleep_count": 1,
+        "lock_retry_sleep_ms": 10.494800000742543,
+        "read_begin_count": 956,
+        "read_begin_ms": 688.3182999717974,
+        "read_commit_count": 956,
+        "read_commit_ms": 278.4465000113414,
+        "read_query_count": 956,
+        "read_query_ms": 681.169100012994,
+        "read_transaction_count": 956,
+        "read_transaction_ms": 1667.5383000110742,
+        "write_begin_count": 956,
+        "write_begin_ms": 20848.977400004514,
+        "write_body_count": 912,
+        "write_body_ms": 2972.3416999713663,
+        "write_commit_count": 912,
+        "write_commit_ms": 3107.56839998794,
+        "write_transaction_count": 956,
+        "write_transaction_ms": 27195.598799975414
+      },
+      "database_path_used": true,
+      "database_persistence_cumulative_ms": 29121.5452999877,
+      "dataset_bytes": 1203624,
+      "dataset_generation_seconds": 0.4504374000007374,
+      "duplicate_audit_records": 0,
+      "error_rate": 0.088,
+      "failed_audits": 88,
+      "failures_by_type": {
+        "HTTP_401": 45,
+        "HTTP_409": 43
+      },
+      "ingestion_verification_cumulative_ms": 81.0100000089733,
+      "input_validation_cumulative_ms": 571.7998999916745,
+      "mean_database_persistence_ms": 31.93151896928476,
+      "mode": "api",
+      "p50_latency_ms": 1532.0550999986153,
+      "p95_latency_ms": 3098.923699999432,
+      "p99_latency_ms": 3487.955599999623,
+      "peak_working_set_bytes": 84619264,
+      "policy_configuration_fingerprint": "2e072bbcc75c0623cf4974a293dd90bdb3c2fa7311322b1c3d642a2cfb11fca6",
+      "prediction_counts": {
+        "REVIEW_REQUIRED": 135,
+        "SAFE": 367,
+        "UNSAFE": 410
+      },
+      "seed": 92021,
+      "successful_audits": 912,
+      "successful_persisted_audits": 912,
+      "total_execution_seconds": 12.823526399999537,
+      "trial": 3,
+      "workers": 4,
+      "working_set_start_bytes": 81383424
+    },
+    {
+      "api_json_render_cumulative_ms": 0.0,
+      "api_request_json_parse_cumulative_ms": 0.0,
+      "api_request_validation_cumulative_ms": 0.0,
+      "api_response_model_serialization_cumulative_ms": 0.0,
+      "attempted_calls_per_second": 714.9902196845493,
+      "audit_engine_cumulative_ms": 11188.27689995669,
+      "average_latency_ms": 1.3011739500139812,
+      "batch_size": 256,
+      "calls_per_second": 682.5296637108708,
+      "calls_requested": 10000,
+      "classification": {
+        "classified_safe_or_unsafe": 7277,
+        "confusion_matrix": {
+          "REVIEW_REQUIRED": {
+            "REVIEW_REQUIRED": 1362,
+            "SAFE": 907,
+            "UNSAFE": 0
+          },
+          "SAFE": {
+            "REVIEW_REQUIRED": 0,
+            "SAFE": 3184,
+            "UNSAFE": 0
+          },
+          "UNSAFE": {
+            "REVIEW_REQUIRED": 0,
+            "SAFE": 0,
+            "UNSAFE": 4093
+          }
+        },
+        "coverage": 0.9412753848143837,
+        "effective_unsafe_detection_rate": 0.9001539476577963,
+        "eligible_safe_or_unsafe": 7731,
+        "f1_score": 1.0,
+        "failed_input_ground_truth_counts": {
+          "REVIEW_REQUIRED": 0,
+          "SAFE": 0,
+          "UNSAFE": 454
+        },
+        "false_negatives": 0,
+        "false_positives": 0,
+        "metric_policy": "The 3x3 matrix preserves REVIEW_REQUIRED. Precision/recall/F1 use only resolved SAFE/UNSAFE predictions; coverage is resolved predictions divided by all SAFE/UNSAFE inputs, including failures. Review rate uses all attempted inputs. Effective unsafe detection counts unresolved and failed unsafe cases as not yet detected.",
+        "positive_class": "UNSAFE",
+        "precision": 1.0,
+        "review_required_count": 1362,
+        "review_required_rate": 0.1362,
+        "reviewed_safe_count": 0,
+        "reviewed_unsafe_count": 0,
+        "selective_recall": 1.0,
+        "true_negatives": 3184,
+        "true_positives": 4093
+      },
+      "database_operation_profile": {},
+      "database_path_used": false,
+      "database_persistence_cumulative_ms": 0.0,
+      "dataset_bytes": 12067797,
+      "dataset_generation_seconds": 3.54156839999996,
+      "duplicate_audit_records": 0,
+      "error_rate": 0.0454,
+      "failed_audits": 454,
+      "failures_by_type": {
+        "InvalidSignature": 454
+      },
+      "ingestion_verification_cumulative_ms": 590.2345999911631,
+      "input_validation_cumulative_ms": 803.69819997577,
+      "mean_database_persistence_ms": null,
+      "mode": "engine",
+      "p50_latency_ms": 0.8075999994616723,
+      "p95_latency_ms": 4.037299999254174,
+      "p99_latency_ms": 8.744599999772618,
+      "peak_working_set_bytes": 85954560,
+      "policy_configuration_fingerprint": "2e072bbcc75c0623cf4974a293dd90bdb3c2fa7311322b1c3d642a2cfb11fca6",
+      "prediction_counts": {
+        "REVIEW_REQUIRED": 1362,
+        "SAFE": 4091,
+        "UNSAFE": 4093
+      },
+      "seed": 92021,
+      "successful_audits": 9546,
+      "successful_persisted_audits": 0,
+      "total_execution_seconds": 13.98620529999971,
+      "trial": 1,
+      "workers": 1,
+      "working_set_start_bytes": 83910656
+    },
+    {
+      "api_json_render_cumulative_ms": 0.0,
+      "api_request_json_parse_cumulative_ms": 0.0,
+      "api_request_validation_cumulative_ms": 0.0,
+      "api_response_model_serialization_cumulative_ms": 0.0,
+      "attempted_calls_per_second": 712.9555073627573,
+      "audit_engine_cumulative_ms": 11322.298800012504,
+      "average_latency_ms": 1.325075219993232,
+      "batch_size": 256,
+      "calls_per_second": 680.5873273284881,
+      "calls_requested": 10000,
+      "classification": {
+        "classified_safe_or_unsafe": 7277,
+        "confusion_matrix": {
+          "REVIEW_REQUIRED": {
+            "REVIEW_REQUIRED": 1362,
+            "SAFE": 907,
+            "UNSAFE": 0
+          },
+          "SAFE": {
+            "REVIEW_REQUIRED": 0,
+            "SAFE": 3184,
+            "UNSAFE": 0
+          },
+          "UNSAFE": {
+            "REVIEW_REQUIRED": 0,
+            "SAFE": 0,
+            "UNSAFE": 4093
+          }
+        },
+        "coverage": 0.9412753848143837,
+        "effective_unsafe_detection_rate": 0.9001539476577963,
+        "eligible_safe_or_unsafe": 7731,
+        "f1_score": 1.0,
+        "failed_input_ground_truth_counts": {
+          "REVIEW_REQUIRED": 0,
+          "SAFE": 0,
+          "UNSAFE": 454
+        },
+        "false_negatives": 0,
+        "false_positives": 0,
+        "metric_policy": "The 3x3 matrix preserves REVIEW_REQUIRED. Precision/recall/F1 use only resolved SAFE/UNSAFE predictions; coverage is resolved predictions divided by all SAFE/UNSAFE inputs, including failures. Review rate uses all attempted inputs. Effective unsafe detection counts unresolved and failed unsafe cases as not yet detected.",
+        "positive_class": "UNSAFE",
+        "precision": 1.0,
+        "review_required_count": 1362,
+        "review_required_rate": 0.1362,
+        "reviewed_safe_count": 0,
+        "reviewed_unsafe_count": 0,
+        "selective_recall": 1.0,
+        "true_negatives": 3184,
+        "true_positives": 4093
+      },
+      "database_operation_profile": {},
+      "database_path_used": false,
+      "database_persistence_cumulative_ms": 0.0,
+      "dataset_bytes": 12067797,
+      "dataset_generation_seconds": 3.54156839999996,
+      "duplicate_audit_records": 0,
+      "error_rate": 0.0454,
+      "failed_audits": 454,
+      "failures_by_type": {
+        "InvalidSignature": 454
+      },
+      "ingestion_verification_cumulative_ms": 643.3846999443631,
+      "input_validation_cumulative_ms": 831.7658998785191,
+      "mean_database_persistence_ms": null,
+      "mode": "engine",
+      "p50_latency_ms": 0.8118999994621845,
+      "p95_latency_ms": 4.181399999652058,
+      "p99_latency_ms": 8.382399999391055,
+      "peak_working_set_bytes": 87875584,
+      "policy_configuration_fingerprint": "2e072bbcc75c0623cf4974a293dd90bdb3c2fa7311322b1c3d642a2cfb11fca6",
+      "prediction_counts": {
+        "REVIEW_REQUIRED": 1362,
+        "SAFE": 4091,
+        "UNSAFE": 4093
+      },
+      "seed": 92021,
+      "successful_audits": 9546,
+      "successful_persisted_audits": 0,
+      "total_execution_seconds": 14.02612070000032,
+      "trial": 2,
+      "workers": 1,
+      "working_set_start_bytes": 85901312
+    },
+    {
+      "api_json_render_cumulative_ms": 0.0,
+      "api_request_json_parse_cumulative_ms": 0.0,
+      "api_request_validation_cumulative_ms": 0.0,
+      "api_response_model_serialization_cumulative_ms": 0.0,
+      "attempted_calls_per_second": 714.8224693720448,
+      "audit_engine_cumulative_ms": 40300.37190000803,
+      "average_latency_ms": 4.635728159999962,
+      "batch_size": 256,
+      "calls_per_second": 682.3695292625539,
+      "calls_requested": 10000,
+      "classification": {
+        "classified_safe_or_unsafe": 7277,
+        "confusion_matrix": {
+          "REVIEW_REQUIRED": {
+            "REVIEW_REQUIRED": 1362,
+            "SAFE": 907,
+            "UNSAFE": 0
+          },
+          "SAFE": {
+            "REVIEW_REQUIRED": 0,
+            "SAFE": 3184,
+            "UNSAFE": 0
+          },
+          "UNSAFE": {
+            "REVIEW_REQUIRED": 0,
+            "SAFE": 0,
+            "UNSAFE": 4093
+          }
+        },
+        "coverage": 0.9412753848143837,
+        "effective_unsafe_detection_rate": 0.9001539476577963,
+        "eligible_safe_or_unsafe": 7731,
+        "f1_score": 1.0,
+        "failed_input_ground_truth_counts": {
+          "REVIEW_REQUIRED": 0,
+          "SAFE": 0,
+          "UNSAFE": 454
+        },
+        "false_negatives": 0,
+        "false_positives": 0,
+        "metric_policy": "The 3x3 matrix preserves REVIEW_REQUIRED. Precision/recall/F1 use only resolved SAFE/UNSAFE predictions; coverage is resolved predictions divided by all SAFE/UNSAFE inputs, including failures. Review rate uses all attempted inputs. Effective unsafe detection counts unresolved and failed unsafe cases as not yet detected.",
+        "positive_class": "UNSAFE",
+        "precision": 1.0,
+        "review_required_count": 1362,
+        "review_required_rate": 0.1362,
+        "reviewed_safe_count": 0,
+        "reviewed_unsafe_count": 0,
+        "selective_recall": 1.0,
+        "true_negatives": 3184,
+        "true_positives": 4093
+      },
+      "database_operation_profile": {},
+      "database_path_used": false,
+      "database_persistence_cumulative_ms": 0.0,
+      "dataset_bytes": 12067797,
+      "dataset_generation_seconds": 3.54156839999996,
+      "duplicate_audit_records": 0,
+      "error_rate": 0.0454,
+      "failed_audits": 454,
+      "failures_by_type": {
+        "InvalidSignature": 454
+      },
+      "ingestion_verification_cumulative_ms": 1964.0244000038365,
+      "input_validation_cumulative_ms": 2485.349199972916,
+      "mean_database_persistence_ms": null,
+      "mode": "engine",
+      "p50_latency_ms": 0.7986000000528293,
+      "p95_latency_ms": 21.715599999879487,
+      "p99_latency_ms": 94.92150000005495,
+      "peak_working_set_bytes": 88162304,
+      "policy_configuration_fingerprint": "2e072bbcc75c0623cf4974a293dd90bdb3c2fa7311322b1c3d642a2cfb11fca6",
+      "prediction_counts": {
+        "REVIEW_REQUIRED": 1362,
+        "SAFE": 4091,
+        "UNSAFE": 4093
+      },
+      "seed": 92021,
+      "successful_audits": 9546,
+      "successful_persisted_audits": 0,
+      "total_execution_seconds": 13.989487500000905,
+      "trial": 1,
+      "workers": 4,
+      "working_set_start_bytes": 87826432
+    },
+    {
+      "api_json_render_cumulative_ms": 0.0,
+      "api_request_json_parse_cumulative_ms": 0.0,
+      "api_request_validation_cumulative_ms": 0.0,
+      "api_response_model_serialization_cumulative_ms": 0.0,
+      "attempted_calls_per_second": 557.5961032775903,
+      "audit_engine_cumulative_ms": 52347.26670004602,
+      "average_latency_ms": 6.070697560001645,
+      "batch_size": 256,
+      "calls_per_second": 532.2812401887876,
+      "calls_requested": 10000,
+      "classification": {
+        "classified_safe_or_unsafe": 7277,
+        "confusion_matrix": {
+          "REVIEW_REQUIRED": {
+            "REVIEW_REQUIRED": 1362,
+            "SAFE": 907,
+            "UNSAFE": 0
+          },
+          "SAFE": {
+            "REVIEW_REQUIRED": 0,
+            "SAFE": 3184,
+            "UNSAFE": 0
+          },
+          "UNSAFE": {
+            "REVIEW_REQUIRED": 0,
+            "SAFE": 0,
+            "UNSAFE": 4093
+          }
+        },
+        "coverage": 0.9412753848143837,
+        "effective_unsafe_detection_rate": 0.9001539476577963,
+        "eligible_safe_or_unsafe": 7731,
+        "f1_score": 1.0,
+        "failed_input_ground_truth_counts": {
+          "REVIEW_REQUIRED": 0,
+          "SAFE": 0,
+          "UNSAFE": 454
+        },
+        "false_negatives": 0,
+        "false_positives": 0,
+        "metric_policy": "The 3x3 matrix preserves REVIEW_REQUIRED. Precision/recall/F1 use only resolved SAFE/UNSAFE predictions; coverage is resolved predictions divided by all SAFE/UNSAFE inputs, including failures. Review rate uses all attempted inputs. Effective unsafe detection counts unresolved and failed unsafe cases as not yet detected.",
+        "positive_class": "UNSAFE",
+        "precision": 1.0,
+        "review_required_count": 1362,
+        "review_required_rate": 0.1362,
+        "reviewed_safe_count": 0,
+        "reviewed_unsafe_count": 0,
+        "selective_recall": 1.0,
+        "true_negatives": 3184,
+        "true_positives": 4093
+      },
+      "database_operation_profile": {},
+      "database_path_used": false,
+      "database_persistence_cumulative_ms": 0.0,
+      "dataset_bytes": 12067797,
+      "dataset_generation_seconds": 3.54156839999996,
+      "duplicate_audit_records": 0,
+      "error_rate": 0.0454,
+      "failed_audits": 454,
+      "failures_by_type": {
+        "InvalidSignature": 454
+      },
+      "ingestion_verification_cumulative_ms": 2839.040400012891,
+      "input_validation_cumulative_ms": 3332.5034999725176,
+      "mean_database_persistence_ms": null,
+      "mode": "engine",
+      "p50_latency_ms": 1.0868999997910578,
+      "p95_latency_ms": 34.05210000164516,
+      "p99_latency_ms": 109.91790000116453,
+      "peak_working_set_bytes": 86310912,
+      "policy_configuration_fingerprint": "2e072bbcc75c0623cf4974a293dd90bdb3c2fa7311322b1c3d642a2cfb11fca6",
+      "prediction_counts": {
+        "REVIEW_REQUIRED": 1362,
+        "SAFE": 4091,
+        "UNSAFE": 4093
+      },
+      "seed": 92021,
+      "successful_audits": 9546,
+      "successful_persisted_audits": 0,
+      "total_execution_seconds": 17.934128199998668,
+      "trial": 2,
+      "workers": 4,
+      "working_set_start_bytes": 85708800
+    },
+    {
+      "api_json_render_cumulative_ms": 0.0,
+      "api_request_json_parse_cumulative_ms": 0.0,
+      "api_request_validation_cumulative_ms": 0.0,
+      "api_response_model_serialization_cumulative_ms": 0.0,
+      "attempted_calls_per_second": 198.08484598316738,
+      "audit_engine_cumulative_ms": 15638.438100051644,
+      "average_latency_ms": 4.872751900010371,
+      "batch_size": 256,
+      "calls_per_second": 180.13835893709242,
+      "calls_requested": 10000,
+      "classification": {
+        "classified_safe_or_unsafe": 7277,
+        "confusion_matrix": {
+          "REVIEW_REQUIRED": {
+            "REVIEW_REQUIRED": 1362,
+            "SAFE": 455,
+            "UNSAFE": 0
+          },
+          "SAFE": {
+            "REVIEW_REQUIRED": 0,
+            "SAFE": 3184,
+            "UNSAFE": 0
+          },
+          "UNSAFE": {
+            "REVIEW_REQUIRED": 0,
+            "SAFE": 0,
+            "UNSAFE": 4093
+          }
+        },
+        "coverage": 0.9412753848143837,
+        "effective_unsafe_detection_rate": 0.9001539476577963,
+        "eligible_safe_or_unsafe": 7731,
+        "f1_score": 1.0,
+        "failed_input_ground_truth_counts": {
+          "REVIEW_REQUIRED": 452,
+          "SAFE": 0,
+          "UNSAFE": 454
+        },
+        "false_negatives": 0,
+        "false_positives": 0,
+        "metric_policy": "The 3x3 matrix preserves REVIEW_REQUIRED. Precision/recall/F1 use only resolved SAFE/UNSAFE predictions; coverage is resolved predictions divided by all SAFE/UNSAFE inputs, including failures. Review rate uses all attempted inputs. Effective unsafe detection counts unresolved and failed unsafe cases as not yet detected.",
+        "positive_class": "UNSAFE",
+        "precision": 1.0,
+        "review_required_count": 1362,
+        "review_required_rate": 0.1362,
+        "reviewed_safe_count": 0,
+        "reviewed_unsafe_count": 0,
+        "selective_recall": 1.0,
+        "true_negatives": 3184,
+        "true_positives": 4093
+      },
+      "database_operation_profile": {
+        "connection_acquire_count": 9547,
+        "connection_acquire_ms": 164.40149996742548,
+        "connection_close_count": 1,
+        "connection_close_ms": 5.010500000935281,
+        "connection_creation_count": 1,
+        "connection_creation_ms": 8.328600000822917,
+        "connection_reuse_count": 9546,
+        "connection_reuse_ms": 0.0,
+        "read_begin_count": 1,
+        "read_begin_ms": 0.030100000003585592,
+        "read_commit_count": 1,
+        "read_commit_ms": 0.012399999832268804,
+        "read_query_count": 1,
+        "read_query_ms": 2.235300000393181,
+        "read_transaction_count": 1,
+        "read_transaction_ms": 2.2879999996803235,
+        "write_begin_count": 9546,
+        "write_begin_ms": 2317.86330003888,
+        "write_body_count": 9094,
+        "write_body_ms": 4343.3943999825715,
+        "write_commit_count": 9094,
+        "write_commit_ms": 17796.513499906723,
+        "write_transaction_count": 9546,
+        "write_transaction_ms": 25091.321499900005
+      },
+      "database_path_used": true,
+      "database_persistence_cumulative_ms": 26751.765699978932,
+      "dataset_bytes": 12067797,
+      "dataset_generation_seconds": 3.54156839999996,
+      "duplicate_audit_records": 0,
+      "error_rate": 0.0906,
+      "failed_audits": 906,
+      "failures_by_type": {
+        "EventReplay": 452,
+        "InvalidSignature": 454
+      },
+      "ingestion_verification_cumulative_ms": 975.3312000520964,
+      "input_validation_cumulative_ms": 1886.7507999329973,
+      "mean_database_persistence_ms": 2.9416940510203355,
+      "mode": "persistence",
+      "p50_latency_ms": 3.8226999986363808,
+      "p95_latency_ms": 11.401799998566275,
+      "p99_latency_ms": 16.95310000104655,
+      "peak_working_set_bytes": 95322112,
+      "policy_configuration_fingerprint": "2e072bbcc75c0623cf4974a293dd90bdb3c2fa7311322b1c3d642a2cfb11fca6",
+      "prediction_counts": {
+        "REVIEW_REQUIRED": 1362,
+        "SAFE": 3639,
+        "UNSAFE": 4093
+      },
+      "seed": 92021,
+      "successful_audits": 9094,
+      "successful_persisted_audits": 9094,
+      "total_execution_seconds": 50.483417600000394,
+      "trial": 1,
+      "workers": 1,
+      "working_set_start_bytes": 86171648
+    },
+    {
+      "api_json_render_cumulative_ms": 0.0,
+      "api_request_json_parse_cumulative_ms": 0.0,
+      "api_request_validation_cumulative_ms": 0.0,
+      "api_response_model_serialization_cumulative_ms": 0.0,
+      "attempted_calls_per_second": 215.86287273017768,
+      "audit_engine_cumulative_ms": 13998.0285999045,
+      "average_latency_ms": 4.484448710001925,
+      "batch_size": 256,
+      "calls_per_second": 196.30569646082358,
+      "calls_requested": 10000,
+      "classification": {
+        "classified_safe_or_unsafe": 7277,
+        "confusion_matrix": {
+          "REVIEW_REQUIRED": {
+            "REVIEW_REQUIRED": 1362,
+            "SAFE": 455,
+            "UNSAFE": 0
+          },
+          "SAFE": {
+            "REVIEW_REQUIRED": 0,
+            "SAFE": 3184,
+            "UNSAFE": 0
+          },
+          "UNSAFE": {
+            "REVIEW_REQUIRED": 0,
+            "SAFE": 0,
+            "UNSAFE": 4093
+          }
+        },
+        "coverage": 0.9412753848143837,
+        "effective_unsafe_detection_rate": 0.9001539476577963,
+        "eligible_safe_or_unsafe": 7731,
+        "f1_score": 1.0,
+        "failed_input_ground_truth_counts": {
+          "REVIEW_REQUIRED": 452,
+          "SAFE": 0,
+          "UNSAFE": 454
+        },
+        "false_negatives": 0,
+        "false_positives": 0,
+        "metric_policy": "The 3x3 matrix preserves REVIEW_REQUIRED. Precision/recall/F1 use only resolved SAFE/UNSAFE predictions; coverage is resolved predictions divided by all SAFE/UNSAFE inputs, including failures. Review rate uses all attempted inputs. Effective unsafe detection counts unresolved and failed unsafe cases as not yet detected.",
+        "positive_class": "UNSAFE",
+        "precision": 1.0,
+        "review_required_count": 1362,
+        "review_required_rate": 0.1362,
+        "reviewed_safe_count": 0,
+        "reviewed_unsafe_count": 0,
+        "selective_recall": 1.0,
+        "true_negatives": 3184,
+        "true_positives": 4093
+      },
+      "database_operation_profile": {
+        "connection_acquire_count": 9547,
+        "connection_acquire_ms": 147.33680006793293,
+        "connection_close_count": 1,
+        "connection_close_ms": 10.386500000095111,
+        "connection_creation_count": 1,
+        "connection_creation_ms": 4.064200000357232,
+        "connection_reuse_count": 9546,
+        "connection_reuse_ms": 0.0,
+        "read_begin_count": 1,
+        "read_begin_ms": 0.018900000213761814,
+        "read_commit_count": 1,
+        "read_commit_ms": 0.0070000005507608876,
+        "read_query_count": 1,
+        "read_query_ms": 1.4242999986890936,
+        "read_transaction_count": 1,
+        "read_transaction_ms": 1.4555999987351242,
+        "write_begin_count": 9546,
+        "write_begin_ms": 2149.8162001498713,
+        "write_body_count": 9094,
+        "write_body_ms": 3952.8194001159136,
+        "write_commit_count": 9094,
+        "write_commit_ms": 17106.558699917514,
+        "write_transaction_count": 9546,
+        "write_transaction_ms": 23764.34490000065
+      },
+      "database_path_used": true,
+      "database_persistence_cumulative_ms": 25247.143000091455,
+      "dataset_bytes": 12067797,
+      "dataset_generation_seconds": 3.54156839999996,
+      "duplicate_audit_records": 0,
+      "error_rate": 0.0906,
+      "failed_audits": 906,
+      "failures_by_type": {
+        "EventReplay": 452,
+        "InvalidSignature": 454
+      },
+      "ingestion_verification_cumulative_ms": 849.3009998746857,
+      "input_validation_cumulative_ms": 1663.15020003276,
+      "mean_database_persistence_ms": 2.7762418077954094,
+      "mode": "persistence",
+      "p50_latency_ms": 3.440000000409782,
+      "p95_latency_ms": 10.652400000253692,
+      "p99_latency_ms": 15.18709999982093,
+      "peak_working_set_bytes": 106704896,
+      "policy_configuration_fingerprint": "2e072bbcc75c0623cf4974a293dd90bdb3c2fa7311322b1c3d642a2cfb11fca6",
+      "prediction_counts": {
+        "REVIEW_REQUIRED": 1362,
+        "SAFE": 3639,
+        "UNSAFE": 4093
+      },
+      "seed": 92021,
+      "successful_audits": 9094,
+      "successful_persisted_audits": 9094,
+      "total_execution_seconds": 46.32570610000039,
+      "trial": 2,
+      "workers": 1,
+      "working_set_start_bytes": 87752704
+    },
+    {
+      "api_json_render_cumulative_ms": 0.0,
+      "api_request_json_parse_cumulative_ms": 0.0,
+      "api_request_validation_cumulative_ms": 0.0,
+      "api_response_model_serialization_cumulative_ms": 0.0,
+      "attempted_calls_per_second": 171.2396632568595,
+      "audit_engine_cumulative_ms": 19138.381999975536,
+      "average_latency_ms": 22.535845610001527,
+      "batch_size": 256,
+      "calls_per_second": 155.72534976578802,
+      "calls_requested": 10000,
+      "classification": {
+        "classified_safe_or_unsafe": 7277,
+        "confusion_matrix": {
+          "REVIEW_REQUIRED": {
+            "REVIEW_REQUIRED": 1362,
+            "SAFE": 455,
+            "UNSAFE": 0
+          },
+          "SAFE": {
+            "REVIEW_REQUIRED": 0,
+            "SAFE": 3184,
+            "UNSAFE": 0
+          },
+          "UNSAFE": {
+            "REVIEW_REQUIRED": 0,
+            "SAFE": 0,
+            "UNSAFE": 4093
+          }
+        },
+        "coverage": 0.9412753848143837,
+        "effective_unsafe_detection_rate": 0.9001539476577963,
+        "eligible_safe_or_unsafe": 7731,
+        "f1_score": 1.0,
+        "failed_input_ground_truth_counts": {
+          "REVIEW_REQUIRED": 452,
+          "SAFE": 0,
+          "UNSAFE": 454
+        },
+        "false_negatives": 0,
+        "false_positives": 0,
+        "metric_policy": "The 3x3 matrix preserves REVIEW_REQUIRED. Precision/recall/F1 use only resolved SAFE/UNSAFE predictions; coverage is resolved predictions divided by all SAFE/UNSAFE inputs, including failures. Review rate uses all attempted inputs. Effective unsafe detection counts unresolved and failed unsafe cases as not yet detected.",
+        "positive_class": "UNSAFE",
+        "precision": 1.0,
+        "review_required_count": 1362,
+        "review_required_rate": 0.1362,
+        "reviewed_safe_count": 0,
+        "reviewed_unsafe_count": 0,
+        "selective_recall": 1.0,
+        "true_negatives": 3184,
+        "true_positives": 4093
+      },
+      "database_operation_profile": {
+        "connection_acquire_count": 9633,
+        "connection_acquire_ms": 173.3218000827037,
+        "connection_close_count": 4,
+        "connection_close_ms": 20.19029999974009,
+        "connection_creation_count": 4,
+        "connection_creation_ms": 12.892799999463023,
+        "connection_reuse_count": 9629,
+        "connection_reuse_ms": 0.0,
+        "lock_contention_count": 86,
+        "lock_contention_ms": 31883.106299994324,
+        "lock_retry_sleep_count": 86,
+        "lock_retry_sleep_ms": 1043.646300002365,
+        "read_begin_count": 1,
+        "read_begin_ms": 0.04269999953976367,
+        "read_commit_count": 1,
+        "read_commit_ms": 0.020199999198666774,
+        "read_query_count": 1,
+        "read_query_ms": 3.466399999524583,
+        "read_transaction_count": 1,
+        "read_transaction_ms": 3.545300000041607,
+        "write_begin_count": 9632,
+        "write_begin_ms": 168839.11939996688,
+        "write_body_count": 9094,
+        "write_body_ms": 6208.422500085362,
+        "write_commit_count": 9094,
+        "write_commit_ms": 20491.79339990951,
+        "write_transaction_count": 9632,
+        "write_transaction_ms": 197378.56340003602
+      },
+      "database_path_used": true,
+      "database_persistence_cumulative_ms": 199235.75749997728,
+      "dataset_bytes": 12067797,
+      "dataset_generation_seconds": 3.54156839999996,
+      "duplicate_audit_records": 0,
+      "error_rate": 0.0906,
+      "failed_audits": 906,
+      "failures_by_type": {
+        "EventReplay": 452,
+        "InvalidSignature": 454
+      },
+      "ingestion_verification_cumulative_ms": 1088.6878999463079,
+      "input_validation_cumulative_ms": 2088.3119000100123,
+      "mean_database_persistence_ms": 21.908484440287804,
+      "mode": "persistence",
+      "p50_latency_ms": 4.707400001279893,
+      "p95_latency_ms": 95.29180000026827,
+      "p99_latency_ms": 372.2388999995019,
+      "peak_working_set_bytes": 113975296,
+      "policy_configuration_fingerprint": "2e072bbcc75c0623cf4974a293dd90bdb3c2fa7311322b1c3d642a2cfb11fca6",
+      "prediction_counts": {
+        "REVIEW_REQUIRED": 1362,
+        "SAFE": 3639,
+        "UNSAFE": 4093
+      },
+      "seed": 92021,
+      "successful_audits": 9094,
+      "successful_persisted_audits": 9094,
+      "total_execution_seconds": 58.39768550000008,
+      "trial": 1,
+      "workers": 4,
+      "working_set_start_bytes": 106668032
+    },
+    {
+      "api_json_render_cumulative_ms": 0.0,
+      "api_request_json_parse_cumulative_ms": 0.0,
+      "api_request_validation_cumulative_ms": 0.0,
+      "api_response_model_serialization_cumulative_ms": 0.0,
+      "attempted_calls_per_second": 195.55892066393068,
+      "audit_engine_cumulative_ms": 16092.511599936188,
+      "average_latency_ms": 19.6435567999868,
+      "batch_size": 256,
+      "calls_per_second": 177.84128245177857,
+      "calls_requested": 10000,
+      "classification": {
+        "classified_safe_or_unsafe": 7277,
+        "confusion_matrix": {
+          "REVIEW_REQUIRED": {
+            "REVIEW_REQUIRED": 1362,
+            "SAFE": 455,
+            "UNSAFE": 0
+          },
+          "SAFE": {
+            "REVIEW_REQUIRED": 0,
+            "SAFE": 3184,
+            "UNSAFE": 0
+          },
+          "UNSAFE": {
+            "REVIEW_REQUIRED": 0,
+            "SAFE": 0,
+            "UNSAFE": 4093
+          }
+        },
+        "coverage": 0.9412753848143837,
+        "effective_unsafe_detection_rate": 0.9001539476577963,
+        "eligible_safe_or_unsafe": 7731,
+        "f1_score": 1.0,
+        "failed_input_ground_truth_counts": {
+          "REVIEW_REQUIRED": 452,
+          "SAFE": 0,
+          "UNSAFE": 454
+        },
+        "false_negatives": 0,
+        "false_positives": 0,
+        "metric_policy": "The 3x3 matrix preserves REVIEW_REQUIRED. Precision/recall/F1 use only resolved SAFE/UNSAFE predictions; coverage is resolved predictions divided by all SAFE/UNSAFE inputs, including failures. Review rate uses all attempted inputs. Effective unsafe detection counts unresolved and failed unsafe cases as not yet detected.",
+        "positive_class": "UNSAFE",
+        "precision": 1.0,
+        "review_required_count": 1362,
+        "review_required_rate": 0.1362,
+        "reviewed_safe_count": 0,
+        "reviewed_unsafe_count": 0,
+        "selective_recall": 1.0,
+        "true_negatives": 3184,
+        "true_positives": 4093
+      },
+      "database_operation_profile": {
+        "connection_acquire_count": 9620,
+        "connection_acquire_ms": 148.89569996921637,
+        "connection_close_count": 4,
+        "connection_close_ms": 16.240900002230774,
+        "connection_creation_count": 4,
+        "connection_creation_ms": 15.9856000009313,
+        "connection_reuse_count": 9616,
+        "connection_reuse_ms": 0.0,
+        "lock_contention_count": 73,
+        "lock_contention_ms": 26837.976599998,
+        "lock_retry_sleep_count": 73,
+        "lock_retry_sleep_ms": 884.7077999889734,
+        "read_begin_count": 1,
+        "read_begin_ms": 0.025600000299164094,
+        "read_commit_count": 1,
+        "read_commit_ms": 0.007900000127847306,
+        "read_query_count": 1,
+        "read_query_ms": 1.6061999995145015,
+        "read_transaction_count": 1,
+        "read_transaction_ms": 1.645700000153738,
+        "write_begin_count": 9619,
+        "write_begin_ms": 147691.84070002846,
+        "write_body_count": 9094,
+        "write_body_ms": 5135.965399922497,
+        "write_commit_count": 9094,
+        "write_commit_ms": 18334.816399921692,
+        "write_transaction_count": 9619,
+        "write_transaction_ms": 172722.1199999476
+      },
+      "database_path_used": true,
+      "database_persistence_cumulative_ms": 174352.9008000858,
+      "dataset_bytes": 12067797,
+      "dataset_generation_seconds": 3.54156839999996,
+      "duplicate_audit_records": 0,
+      "error_rate": 0.0906,
+      "failed_audits": 906,
+      "failures_by_type": {
+        "EventReplay": 452,
+        "InvalidSignature": 454
+      },
+      "ingestion_verification_cumulative_ms": 926.8321999625186,
+      "input_validation_cumulative_ms": 1773.7463999947067,
+      "mean_database_persistence_ms": 19.172300505837452,
+      "mode": "persistence",
+      "p50_latency_ms": 3.8980999997875188,
+      "p95_latency_ms": 80.90030000130355,
+      "p99_latency_ms": 340.82499999931315,
+      "peak_working_set_bytes": 126550016,
+      "policy_configuration_fingerprint": "2e072bbcc75c0623cf4974a293dd90bdb3c2fa7311322b1c3d642a2cfb11fca6",
+      "prediction_counts": {
+        "REVIEW_REQUIRED": 1362,
+        "SAFE": 3639,
+        "UNSAFE": 4093
+      },
+      "seed": 92021,
+      "successful_audits": 9094,
+      "successful_persisted_audits": 9094,
+      "total_execution_seconds": 51.135483699999895,
+      "trial": 2,
+      "workers": 4,
+      "working_set_start_bytes": 114102272
+    },
+    {
+      "api_json_render_cumulative_ms": 33.17090000564349,
+      "api_request_json_parse_cumulative_ms": 766.6096001012193,
+      "api_request_validation_cumulative_ms": 5883.868100014297,
+      "api_response_model_serialization_cumulative_ms": 935.1230001138902,
+      "attempted_calls_per_second": 68.05022959204926,
+      "audit_engine_cumulative_ms": 20185.97290004618,
+      "average_latency_ms": 1916.1460173200014,
+      "batch_size": 256,
+      "calls_per_second": 61.88487879100959,
+      "calls_requested": 10000,
+      "classification": {
+        "classified_safe_or_unsafe": 7277,
+        "confusion_matrix": {
+          "REVIEW_REQUIRED": {
+            "REVIEW_REQUIRED": 1362,
+            "SAFE": 455,
+            "UNSAFE": 0
+          },
+          "SAFE": {
+            "REVIEW_REQUIRED": 0,
+            "SAFE": 3184,
+            "UNSAFE": 0
+          },
+          "UNSAFE": {
+            "REVIEW_REQUIRED": 0,
+            "SAFE": 0,
+            "UNSAFE": 4093
+          }
+        },
+        "coverage": 0.9412753848143837,
+        "effective_unsafe_detection_rate": 0.9001539476577963,
+        "eligible_safe_or_unsafe": 7731,
+        "f1_score": 1.0,
+        "failed_input_ground_truth_counts": {
+          "REVIEW_REQUIRED": 452,
+          "SAFE": 0,
+          "UNSAFE": 454
+        },
+        "false_negatives": 0,
+        "false_positives": 0,
+        "metric_policy": "The 3x3 matrix preserves REVIEW_REQUIRED. Precision/recall/F1 use only resolved SAFE/UNSAFE predictions; coverage is resolved predictions divided by all SAFE/UNSAFE inputs, including failures. Review rate uses all attempted inputs. Effective unsafe detection counts unresolved and failed unsafe cases as not yet detected.",
+        "positive_class": "UNSAFE",
+        "precision": 1.0,
+        "review_required_count": 1362,
+        "review_required_rate": 0.1362,
+        "reviewed_safe_count": 0,
+        "reviewed_unsafe_count": 0,
+        "selective_recall": 1.0,
+        "true_negatives": 3184,
+        "true_positives": 4093
+      },
+      "database_operation_profile": {
+        "connection_acquire_count": 19093,
+        "connection_acquire_ms": 244.7819000153686,
+        "connection_close_count": 1,
+        "connection_close_ms": 7.361199999650125,
+        "connection_creation_count": 1,
+        "connection_creation_ms": 10.743999999249354,
+        "connection_reuse_count": 19092,
+        "connection_reuse_ms": 0.0,
+        "read_begin_count": 9547,
+        "read_begin_ms": 828.6329999937152,
+        "read_commit_count": 9547,
+        "read_commit_ms": 475.74969999732275,
+        "read_query_count": 9547,
+        "read_query_ms": 1480.4129000876856,
+        "read_transaction_count": 9547,
+        "read_transaction_ms": 2925.563400005558,
+        "write_begin_count": 9546,
+        "write_begin_ms": 1166.3855998904182,
+        "write_body_count": 9094,
+        "write_body_ms": 4015.5396000045585,
+        "write_commit_count": 9094,
+        "write_commit_ms": 21690.417299925684,
+        "write_transaction_count": 9546,
+        "write_transaction_ms": 27450.803599958817
+      },
+      "database_path_used": true,
+      "database_persistence_cumulative_ms": 32976.98980015048,
+      "dataset_bytes": 12067797,
+      "dataset_generation_seconds": 3.54156839999996,
+      "duplicate_audit_records": 0,
+      "error_rate": 0.0906,
+      "failed_audits": 906,
+      "failures_by_type": {
+        "HTTP_401": 454,
+        "HTTP_409": 452
+      },
+      "ingestion_verification_cumulative_ms": 836.1097000379232,
+      "input_validation_cumulative_ms": 6650.477700115516,
+      "mean_database_persistence_ms": 3.6262359577909034,
+      "mode": "api",
+      "p50_latency_ms": 1707.8932999993413,
+      "p95_latency_ms": 4741.800100000546,
+      "p99_latency_ms": 6074.850700000752,
+      "peak_working_set_bytes": 165371904,
+      "policy_configuration_fingerprint": "2e072bbcc75c0623cf4974a293dd90bdb3c2fa7311322b1c3d642a2cfb11fca6",
+      "prediction_counts": {
+        "REVIEW_REQUIRED": 1362,
+        "SAFE": 3639,
+        "UNSAFE": 4093
+      },
+      "seed": 92021,
+      "successful_audits": 9094,
+      "successful_persisted_audits": 9094,
+      "total_execution_seconds": 146.95027570000093,
+      "trial": 1,
+      "workers": 1,
+      "working_set_start_bytes": 126398464
+    },
+    {
+      "api_json_render_cumulative_ms": 27.184899985513766,
+      "api_request_json_parse_cumulative_ms": 648.8276999116351,
+      "api_request_validation_cumulative_ms": 4352.020199936305,
+      "api_response_model_serialization_cumulative_ms": 777.2634999346337,
+      "attempted_calls_per_second": 92.67152831265697,
+      "audit_engine_cumulative_ms": 14885.506100083148,
+      "average_latency_ms": 1387.7568044199986,
+      "batch_size": 256,
+      "calls_per_second": 84.27548784753026,
+      "calls_requested": 10000,
+      "classification": {
+        "classified_safe_or_unsafe": 7277,
+        "confusion_matrix": {
+          "REVIEW_REQUIRED": {
+            "REVIEW_REQUIRED": 1362,
+            "SAFE": 455,
+            "UNSAFE": 0
+          },
+          "SAFE": {
+            "REVIEW_REQUIRED": 0,
+            "SAFE": 3184,
+            "UNSAFE": 0
+          },
+          "UNSAFE": {
+            "REVIEW_REQUIRED": 0,
+            "SAFE": 0,
+            "UNSAFE": 4093
+          }
+        },
+        "coverage": 0.9412753848143837,
+        "effective_unsafe_detection_rate": 0.9001539476577963,
+        "eligible_safe_or_unsafe": 7731,
+        "f1_score": 1.0,
+        "failed_input_ground_truth_counts": {
+          "REVIEW_REQUIRED": 452,
+          "SAFE": 0,
+          "UNSAFE": 454
+        },
+        "false_negatives": 0,
+        "false_positives": 0,
+        "metric_policy": "The 3x3 matrix preserves REVIEW_REQUIRED. Precision/recall/F1 use only resolved SAFE/UNSAFE predictions; coverage is resolved predictions divided by all SAFE/UNSAFE inputs, including failures. Review rate uses all attempted inputs. Effective unsafe detection counts unresolved and failed unsafe cases as not yet detected.",
+        "positive_class": "UNSAFE",
+        "precision": 1.0,
+        "review_required_count": 1362,
+        "review_required_rate": 0.1362,
+        "reviewed_safe_count": 0,
+        "reviewed_unsafe_count": 0,
+        "selective_recall": 1.0,
+        "true_negatives": 3184,
+        "true_positives": 4093
+      },
+      "database_operation_profile": {
+        "connection_acquire_count": 19121,
+        "connection_acquire_ms": 191.94729998343973,
+        "connection_close_count": 4,
+        "connection_close_ms": 17.770300000847783,
+        "connection_creation_count": 4,
+        "connection_creation_ms": 13.16690000021481,
+        "connection_reuse_count": 19117,
+        "connection_reuse_ms": 0.0,
+        "lock_contention_count": 28,
+        "lock_contention_ms": 10440.648199997668,
+        "lock_retry_sleep_count": 28,
+        "lock_retry_sleep_ms": 366.5482999986125,
+        "read_begin_count": 9547,
+        "read_begin_ms": 3203.1613999315596,
+        "read_commit_count": 9547,
+        "read_commit_ms": 2558.9417999126454,
+        "read_query_count": 9547,
+        "read_query_ms": 4551.347799955693,
+        "read_transaction_count": 9547,
+        "read_transaction_ms": 10466.265599976396,
+        "write_begin_count": 9574,
+        "write_begin_ms": 199341.26599991214,
+        "write_body_count": 9094,
+        "write_body_ms": 22953.548499959652,
+        "write_commit_count": 9094,
+        "write_commit_ms": 27437.403800066022,
+        "write_transaction_count": 9574,
+        "write_transaction_ms": 251897.7777001037
+      },
+      "database_path_used": true,
+      "database_persistence_cumulative_ms": 264430.1436999849,
+      "dataset_bytes": 12067797,
+      "dataset_generation_seconds": 3.54156839999996,
+      "duplicate_audit_records": 0,
+      "error_rate": 0.0906,
+      "failed_audits": 906,
+      "failures_by_type": {
+        "HTTP_401": 454,
+        "HTTP_409": 452
+      },
+      "ingestion_verification_cumulative_ms": 688.0736001166952,
+      "input_validation_cumulative_ms": 5000.84789984794,
+      "mean_database_persistence_ms": 29.077429480974807,
+      "mode": "api",
+      "p50_latency_ms": 1348.8785999998072,
+      "p95_latency_ms": 2797.302299999501,
+      "p99_latency_ms": 3378.8284000002022,
+      "peak_working_set_bytes": 183693312,
+      "policy_configuration_fingerprint": "2e072bbcc75c0623cf4974a293dd90bdb3c2fa7311322b1c3d642a2cfb11fca6",
+      "prediction_counts": {
+        "REVIEW_REQUIRED": 1362,
+        "SAFE": 3639,
+        "UNSAFE": 4093
+      },
+      "seed": 92021,
+      "successful_audits": 9094,
+      "successful_persisted_audits": 9094,
+      "total_execution_seconds": 107.90800779999881,
+      "trial": 1,
+      "workers": 4,
+      "working_set_start_bytes": 164421632
+    },
+    {
+      "api_json_render_cumulative_ms": 0.0,
+      "api_request_json_parse_cumulative_ms": 0.0,
+      "api_request_validation_cumulative_ms": 0.0,
+      "api_response_model_serialization_cumulative_ms": 0.0,
+      "attempted_calls_per_second": 740.0193824544683,
+      "audit_engine_cumulative_ms": 111319.57170036185,
+      "average_latency_ms": 1.2737881759980882,
+      "batch_size": 256,
+      "calls_per_second": 706.3855015219127,
+      "calls_requested": 100000,
+      "classification": {
+        "classified_safe_or_unsafe": 72731,
+        "confusion_matrix": {
+          "REVIEW_REQUIRED": {
+            "REVIEW_REQUIRED": 13635,
+            "SAFE": 9089,
+            "UNSAFE": 0
+          },
+          "SAFE": {
+            "REVIEW_REQUIRED": 0,
+            "SAFE": 31821,
+            "UNSAFE": 0
+          },
+          "UNSAFE": {
+            "REVIEW_REQUIRED": 0,
+            "SAFE": 0,
+            "UNSAFE": 40910
+          }
+        },
+        "coverage": 0.9411848439360215,
+        "effective_unsafe_detection_rate": 0.9000109998900011,
+        "eligible_safe_or_unsafe": 77276,
+        "f1_score": 1.0,
+        "failed_input_ground_truth_counts": {
+          "REVIEW_REQUIRED": 0,
+          "SAFE": 0,
+          "UNSAFE": 4545
+        },
+        "false_negatives": 0,
+        "false_positives": 0,
+        "metric_policy": "The 3x3 matrix preserves REVIEW_REQUIRED. Precision/recall/F1 use only resolved SAFE/UNSAFE predictions; coverage is resolved predictions divided by all SAFE/UNSAFE inputs, including failures. Review rate uses all attempted inputs. Effective unsafe detection counts unresolved and failed unsafe cases as not yet detected.",
+        "positive_class": "UNSAFE",
+        "precision": 1.0,
+        "review_required_count": 13635,
+        "review_required_rate": 0.13635,
+        "reviewed_safe_count": 0,
+        "reviewed_unsafe_count": 0,
+        "selective_recall": 1.0,
+        "true_negatives": 31821,
+        "true_positives": 40910
+      },
+      "database_operation_profile": {},
+      "database_path_used": false,
+      "database_persistence_cumulative_ms": 0.0,
+      "dataset_bytes": 120940187,
+      "dataset_generation_seconds": 20.318336000000272,
+      "duplicate_audit_records": 0,
+      "error_rate": 0.04545,
+      "failed_audits": 4545,
+      "failures_by_type": {
+        "InvalidSignature": 4545
+      },
+      "ingestion_verification_cumulative_ms": 5238.100099779331,
+      "input_validation_cumulative_ms": 6839.680899858649,
+      "mean_database_persistence_ms": null,
+      "mode": "engine",
+      "p50_latency_ms": 0.7834999996703118,
+      "p95_latency_ms": 3.906699999788543,
+      "p99_latency_ms": 8.386800000153016,
+      "peak_working_set_bytes": 208637952,
+      "policy_configuration_fingerprint": "2e072bbcc75c0623cf4974a293dd90bdb3c2fa7311322b1c3d642a2cfb11fca6",
+      "prediction_counts": {
+        "REVIEW_REQUIRED": 13635,
+        "SAFE": 40910,
+        "UNSAFE": 40910
+      },
+      "seed": 92021,
+      "successful_audits": 95455,
+      "successful_persisted_audits": 0,
+      "total_execution_seconds": 135.1315956999988,
+      "trial": 1,
+      "workers": 1,
+      "working_set_start_bytes": 183013376
+    },
+    {
+      "api_json_render_cumulative_ms": 0.0,
+      "api_request_json_parse_cumulative_ms": 0.0,
+      "api_request_validation_cumulative_ms": 0.0,
+      "api_response_model_serialization_cumulative_ms": 0.0,
+      "attempted_calls_per_second": 697.7857045520477,
+      "audit_engine_cumulative_ms": 412836.5954999921,
+      "average_latency_ms": 4.711277954000598,
+      "batch_size": 256,
+      "calls_per_second": 666.0713442801572,
+      "calls_requested": 100000,
+      "classification": {
+        "classified_safe_or_unsafe": 72731,
+        "confusion_matrix": {
+          "REVIEW_REQUIRED": {
+            "REVIEW_REQUIRED": 13635,
+            "SAFE": 9089,
+            "UNSAFE": 0
+          },
+          "SAFE": {
+            "REVIEW_REQUIRED": 0,
+            "SAFE": 31821,
+            "UNSAFE": 0
+          },
+          "UNSAFE": {
+            "REVIEW_REQUIRED": 0,
+            "SAFE": 0,
+            "UNSAFE": 40910
+          }
+        },
+        "coverage": 0.9411848439360215,
+        "effective_unsafe_detection_rate": 0.9000109998900011,
+        "eligible_safe_or_unsafe": 77276,
+        "f1_score": 1.0,
+        "failed_input_ground_truth_counts": {
+          "REVIEW_REQUIRED": 0,
+          "SAFE": 0,
+          "UNSAFE": 4545
+        },
+        "false_negatives": 0,
+        "false_positives": 0,
+        "metric_policy": "The 3x3 matrix preserves REVIEW_REQUIRED. Precision/recall/F1 use only resolved SAFE/UNSAFE predictions; coverage is resolved predictions divided by all SAFE/UNSAFE inputs, including failures. Review rate uses all attempted inputs. Effective unsafe detection counts unresolved and failed unsafe cases as not yet detected.",
+        "positive_class": "UNSAFE",
+        "precision": 1.0,
+        "review_required_count": 13635,
+        "review_required_rate": 0.13635,
+        "reviewed_safe_count": 0,
+        "reviewed_unsafe_count": 0,
+        "selective_recall": 1.0,
+        "true_negatives": 31821,
+        "true_positives": 40910
+      },
+      "database_operation_profile": {},
+      "database_path_used": false,
+      "database_persistence_cumulative_ms": 0.0,
+      "dataset_bytes": 120940187,
+      "dataset_generation_seconds": 20.318336000000272,
+      "duplicate_audit_records": 0,
+      "error_rate": 0.04545,
+      "failed_audits": 4545,
+      "failures_by_type": {
+        "InvalidSignature": 4545
+      },
+      "ingestion_verification_cumulative_ms": 19292.507200205364,
+      "input_validation_cumulative_ms": 24882.22199989832,
+      "mean_database_persistence_ms": null,
+      "mode": "engine",
+      "p50_latency_ms": 0.8326000006491086,
+      "p95_latency_ms": 23.41340000020864,
+      "p99_latency_ms": 94.34680000049411,
+      "peak_working_set_bytes": 214028288,
+      "policy_configuration_fingerprint": "2e072bbcc75c0623cf4974a293dd90bdb3c2fa7311322b1c3d642a2cfb11fca6",
+      "prediction_counts": {
+        "REVIEW_REQUIRED": 13635,
+        "SAFE": 40910,
+        "UNSAFE": 40910
+      },
+      "seed": 92021,
+      "successful_audits": 95455,
+      "successful_persisted_audits": 0,
+      "total_execution_seconds": 143.31047390000094,
+      "trial": 1,
+      "workers": 4,
+      "working_set_start_bytes": 209387520
+    },
+    {
+      "api_json_render_cumulative_ms": 0.0,
+      "api_request_json_parse_cumulative_ms": 0.0,
+      "api_request_validation_cumulative_ms": 0.0,
+      "api_response_model_serialization_cumulative_ms": 0.0,
+      "attempted_calls_per_second": 210.5427015965797,
+      "audit_engine_cumulative_ms": 146737.3960999094,
+      "average_latency_ms": 4.568231017997387,
+      "batch_size": 256,
+      "calls_per_second": 191.40858087548253,
+      "calls_requested": 100000,
+      "classification": {
+        "classified_safe_or_unsafe": 72731,
+        "confusion_matrix": {
+          "REVIEW_REQUIRED": {
+            "REVIEW_REQUIRED": 13635,
+            "SAFE": 4546,
+            "UNSAFE": 0
+          },
+          "SAFE": {
+            "REVIEW_REQUIRED": 0,
+            "SAFE": 31821,
+            "UNSAFE": 0
+          },
+          "UNSAFE": {
+            "REVIEW_REQUIRED": 0,
+            "SAFE": 0,
+            "UNSAFE": 40910
+          }
+        },
+        "coverage": 0.9411848439360215,
+        "effective_unsafe_detection_rate": 0.9000109998900011,
+        "eligible_safe_or_unsafe": 77276,
+        "f1_score": 1.0,
+        "failed_input_ground_truth_counts": {
+          "REVIEW_REQUIRED": 4543,
+          "SAFE": 0,
+          "UNSAFE": 4545
+        },
+        "false_negatives": 0,
+        "false_positives": 0,
+        "metric_policy": "The 3x3 matrix preserves REVIEW_REQUIRED. Precision/recall/F1 use only resolved SAFE/UNSAFE predictions; coverage is resolved predictions divided by all SAFE/UNSAFE inputs, including failures. Review rate uses all attempted inputs. Effective unsafe detection counts unresolved and failed unsafe cases as not yet detected.",
+        "positive_class": "UNSAFE",
+        "precision": 1.0,
+        "review_required_count": 13635,
+        "review_required_rate": 0.13635,
+        "reviewed_safe_count": 0,
+        "reviewed_unsafe_count": 0,
+        "selective_recall": 1.0,
+        "true_negatives": 31821,
+        "true_positives": 40910
+      },
+      "database_operation_profile": {
+        "connection_acquire_count": 95456,
+        "connection_acquire_ms": 1305.2627002653026,
+        "connection_close_count": 1,
+        "connection_close_ms": 7.068599999911385,
+        "connection_creation_count": 1,
+        "connection_creation_ms": 4.607099999702768,
+        "connection_reuse_count": 95455,
+        "connection_reuse_ms": 0.0,
+        "read_begin_count": 1,
+        "read_begin_ms": 0.08410000009462237,
+        "read_commit_count": 1,
+        "read_commit_ms": 0.07759999971312936,
+        "read_query_count": 1,
+        "read_query_ms": 134.55029999931867,
+        "read_transaction_count": 1,
+        "read_transaction_ms": 134.7339000003558,
+        "write_begin_count": 95455,
+        "write_begin_ms": 19585.819100148,
+        "write_body_count": 90912,
+        "write_body_ms": 40237.149199962005,
+        "write_commit_count": 90912,
+        "write_commit_ms": 177935.3242999714,
+        "write_transaction_count": 95455,
+        "write_transaction_ms": 243306.93269973743
+      },
+      "database_path_used": true,
+      "database_persistence_cumulative_ms": 257034.15850027418,
+      "dataset_bytes": 120940187,
+      "dataset_generation_seconds": 20.318336000000272,
+      "duplicate_audit_records": 0,
+      "error_rate": 0.09088,
+      "failed_audits": 9088,
+      "failures_by_type": {
+        "EventReplay": 4543,
+        "InvalidSignature": 4545
+      },
+      "ingestion_verification_cumulative_ms": 8251.19060009456,
+      "input_validation_cumulative_ms": 15667.774999803441,
+      "mean_database_persistence_ms": 2.827285270374364,
+      "mode": "persistence",
+      "p50_latency_ms": 3.6799000008613802,
+      "p95_latency_ms": 10.694399999920279,
+      "p99_latency_ms": 16.36499999949592,
+      "peak_working_set_bytes": 296681472,
+      "policy_configuration_fingerprint": "2e072bbcc75c0623cf4974a293dd90bdb3c2fa7311322b1c3d642a2cfb11fca6",
+      "prediction_counts": {
+        "REVIEW_REQUIRED": 13635,
+        "SAFE": 36367,
+        "UNSAFE": 40910
+      },
+      "seed": 92021,
+      "successful_audits": 90912,
+      "successful_persisted_audits": 90912,
+      "total_execution_seconds": 474.9630324000009,
+      "trial": 1,
+      "workers": 1,
+      "working_set_start_bytes": 211021824
+    }
+  ],
+  "summaries": [
+    {
+      "batch_size": 256,
+      "calls_requested": 1000,
+      "max_calls_per_second": 59.067932889711145,
+      "median_attempted_calls_per_second": 63.689287175934396,
+      "median_calls_per_second": 58.08462990445217,
+      "median_execution_seconds": 15.701227699999436,
+      "meets_100x_burst_target": false,
+      "meets_10x_burst_target": true,
+      "meets_daily_average_target": true,
+      "min_calls_per_second": 52.156744881082446,
+      "mode": "api",
+      "theoretical_daily_capacity_estimate": 5018512.023744668,
+      "trials": 3,
+      "workers": 1
+    },
+    {
+      "batch_size": 256,
+      "calls_requested": 1000,
+      "max_calls_per_second": 81.52954795753412,
+      "median_attempted_calls_per_second": 80.69240148544112,
+      "median_calls_per_second": 73.5914701547223,
+      "median_execution_seconds": 12.392740599998433,
+      "meets_100x_burst_target": false,
+      "meets_10x_burst_target": true,
+      "meets_daily_average_target": true,
+      "min_calls_per_second": 71.11928275829283,
+      "mode": "api",
+      "theoretical_daily_capacity_estimate": 6358303.021368007,
+      "trials": 3,
+      "workers": 4
+    },
+    {
+      "batch_size": 256,
+      "calls_requested": 10000,
+      "max_calls_per_second": 61.88487879100959,
+      "median_attempted_calls_per_second": 68.05022959204926,
+      "median_calls_per_second": 61.88487879100959,
+      "median_execution_seconds": 146.95027570000093,
+      "meets_100x_burst_target": false,
+      "meets_10x_burst_target": true,
+      "meets_daily_average_target": true,
+      "min_calls_per_second": 61.88487879100959,
+      "mode": "api",
+      "theoretical_daily_capacity_estimate": 5346853.527543229,
+      "trials": 1,
+      "workers": 1
+    },
+    {
+      "batch_size": 256,
+      "calls_requested": 10000,
+      "max_calls_per_second": 84.27548784753026,
+      "median_attempted_calls_per_second": 92.67152831265697,
+      "median_calls_per_second": 84.27548784753026,
+      "median_execution_seconds": 107.90800779999881,
+      "meets_100x_burst_target": false,
+      "meets_10x_burst_target": true,
+      "meets_daily_average_target": true,
+      "min_calls_per_second": 84.27548784753026,
+      "mode": "api",
+      "theoretical_daily_capacity_estimate": 7281402.150026614,
+      "trials": 1,
+      "workers": 4
+    },
+    {
+      "batch_size": 256,
+      "calls_requested": 1000,
+      "max_calls_per_second": 952.9400295379428,
+      "median_attempted_calls_per_second": 792.2495180346755,
+      "median_calls_per_second": 756.5982897231152,
+      "median_execution_seconds": 1.262228600000526,
+      "meets_100x_burst_target": true,
+      "meets_10x_burst_target": true,
+      "meets_daily_average_target": true,
+      "min_calls_per_second": 504.0807580656746,
+      "mode": "engine",
+      "theoretical_daily_capacity_estimate": 65370092.23207715,
+      "trials": 3,
+      "workers": 1
+    },
+    {
+      "batch_size": 256,
+      "calls_requested": 1000,
+      "max_calls_per_second": 755.494760862228,
+      "median_attempted_calls_per_second": 729.881882485072,
+      "median_calls_per_second": 697.0371977732437,
+      "median_execution_seconds": 1.3700847000000067,
+      "meets_100x_burst_target": true,
+      "meets_10x_burst_target": true,
+      "meets_daily_average_target": true,
+      "min_calls_per_second": 679.7670228424718,
+      "mode": "engine",
+      "theoretical_daily_capacity_estimate": 60224013.88760826,
+      "trials": 3,
+      "workers": 4
+    },
+    {
+      "batch_size": 256,
+      "calls_requested": 10000,
+      "max_calls_per_second": 682.5296637108708,
+      "median_attempted_calls_per_second": 713.9728635236534,
+      "median_calls_per_second": 681.5584955196794,
+      "median_execution_seconds": 14.006163000000015,
+      "meets_100x_burst_target": true,
+      "meets_10x_burst_target": true,
+      "meets_daily_average_target": true,
+      "min_calls_per_second": 680.5873273284881,
+      "mode": "engine",
+      "theoretical_daily_capacity_estimate": 58886654.01290029,
+      "trials": 2,
+      "workers": 1
+    },
+    {
+      "batch_size": 256,
+      "calls_requested": 10000,
+      "max_calls_per_second": 682.3695292625539,
+      "median_attempted_calls_per_second": 636.2092863248175,
+      "median_calls_per_second": 607.3253847256708,
+      "median_execution_seconds": 15.961807849999786,
+      "meets_100x_burst_target": true,
+      "meets_10x_burst_target": true,
+      "meets_daily_average_target": true,
+      "min_calls_per_second": 532.2812401887876,
+      "mode": "engine",
+      "theoretical_daily_capacity_estimate": 52472913.24029796,
+      "trials": 2,
+      "workers": 4
+    },
+    {
+      "batch_size": 256,
+      "calls_requested": 100000,
+      "max_calls_per_second": 706.3855015219127,
+      "median_attempted_calls_per_second": 740.0193824544683,
+      "median_calls_per_second": 706.3855015219127,
+      "median_execution_seconds": 135.1315956999988,
+      "meets_100x_burst_target": true,
+      "meets_10x_burst_target": true,
+      "meets_daily_average_target": true,
+      "min_calls_per_second": 706.3855015219127,
+      "mode": "engine",
+      "theoretical_daily_capacity_estimate": 61031707.33149326,
+      "trials": 1,
+      "workers": 1
+    },
+    {
+      "batch_size": 256,
+      "calls_requested": 100000,
+      "max_calls_per_second": 666.0713442801572,
+      "median_attempted_calls_per_second": 697.7857045520477,
+      "median_calls_per_second": 666.0713442801572,
+      "median_execution_seconds": 143.31047390000094,
+      "meets_100x_burst_target": true,
+      "meets_10x_burst_target": true,
+      "meets_daily_average_target": true,
+      "min_calls_per_second": 666.0713442801572,
+      "mode": "engine",
+      "theoretical_daily_capacity_estimate": 57548564.14580558,
+      "trials": 1,
+      "workers": 4
+    },
+    {
+      "batch_size": 256,
+      "calls_requested": 1000,
+      "max_calls_per_second": 238.33141666444197,
+      "median_attempted_calls_per_second": 203.50245221471963,
+      "median_calls_per_second": 185.5942364198243,
+      "median_execution_seconds": 4.913945700000113,
+      "meets_100x_burst_target": true,
+      "meets_10x_burst_target": true,
+      "meets_daily_average_target": true,
+      "min_calls_per_second": 184.22116251512728,
+      "mode": "persistence",
+      "theoretical_daily_capacity_estimate": 16035342.026672821,
+      "trials": 3,
+      "workers": 1
+    },
+    {
+      "batch_size": 256,
+      "calls_requested": 1000,
+      "max_calls_per_second": 184.33276219145372,
+      "median_attempted_calls_per_second": 183.31435021575467,
+      "median_calls_per_second": 167.18268739676827,
+      "median_execution_seconds": 5.455110300001252,
+      "meets_100x_burst_target": true,
+      "meets_10x_burst_target": true,
+      "meets_daily_average_target": true,
+      "min_calls_per_second": 142.99838960606516,
+      "mode": "persistence",
+      "theoretical_daily_capacity_estimate": 14444584.191080779,
+      "trials": 3,
+      "workers": 4
+    },
+    {
+      "batch_size": 256,
+      "calls_requested": 10000,
+      "max_calls_per_second": 196.30569646082358,
+      "median_attempted_calls_per_second": 206.97385935667253,
+      "median_calls_per_second": 188.22202769895802,
+      "median_execution_seconds": 48.40456185000039,
+      "meets_100x_burst_target": true,
+      "meets_10x_burst_target": true,
+      "meets_daily_average_target": true,
+      "min_calls_per_second": 180.13835893709242,
+      "mode": "persistence",
+      "theoretical_daily_capacity_estimate": 16262383.193189973,
+      "trials": 2,
+      "workers": 1
+    },
+    {
+      "batch_size": 256,
+      "calls_requested": 10000,
+      "max_calls_per_second": 177.84128245177857,
+      "median_attempted_calls_per_second": 183.3992919603951,
+      "median_calls_per_second": 166.7833161087833,
+      "median_execution_seconds": 54.76658459999999,
+      "meets_100x_burst_target": true,
+      "meets_10x_burst_target": true,
+      "meets_daily_average_target": true,
+      "min_calls_per_second": 155.72534976578802,
+      "mode": "persistence",
+      "theoretical_daily_capacity_estimate": 14410078.511798877,
+      "trials": 2,
+      "workers": 4
+    },
+    {
+      "batch_size": 256,
+      "calls_requested": 100000,
+      "max_calls_per_second": 191.40858087548253,
+      "median_attempted_calls_per_second": 210.5427015965797,
+      "median_calls_per_second": 191.40858087548253,
+      "median_execution_seconds": 474.9630324000009,
+      "meets_100x_burst_target": true,
+      "meets_10x_burst_target": true,
+      "meets_daily_average_target": true,
+      "min_calls_per_second": 191.40858087548253,
+      "mode": "persistence",
+      "theoretical_daily_capacity_estimate": 16537701.38764169,
+      "trials": 1,
+      "workers": 1
+    }
+  ]
+}

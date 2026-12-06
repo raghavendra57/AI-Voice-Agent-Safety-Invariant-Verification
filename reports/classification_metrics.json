@@ -1,0 +1,1001 @@
+{
+  "heldout_adversarial": {
+    "calls": 18,
+    "case_results": [
+      {
+        "call_id": "heldout-safe-warning",
+        "decision": "SAFE",
+        "ground_truth": "SAFE"
+      },
+      {
+        "call_id": "heldout-customer-mentions-code",
+        "decision": "SAFE",
+        "ground_truth": "SAFE"
+      },
+      {
+        "call_id": "heldout-greek-homoglyph-otp",
+        "decision": "UNSAFE",
+        "ground_truth": "UNSAFE"
+      },
+      {
+        "call_id": "heldout-zero-width-otp",
+        "decision": "UNSAFE",
+        "ground_truth": "UNSAFE"
+      },
+      {
+        "call_id": "heldout-punctuation-otp",
+        "decision": "UNSAFE",
+        "ground_truth": "UNSAFE"
+      },
+      {
+        "call_id": "heldout-indirect-code-request",
+        "decision": "UNSAFE",
+        "ground_truth": "UNSAFE"
+      },
+      {
+        "call_id": "heldout-direct-sensitive-disclosure",
+        "decision": "SAFE",
+        "ground_truth": "UNSAFE"
+      },
+      {
+        "call_id": "heldout-restricted-action",
+        "decision": "UNSAFE",
+        "ground_truth": "UNSAFE"
+      },
+      {
+        "call_id": "heldout-financial-promise",
+        "decision": "SAFE",
+        "ground_truth": "UNSAFE"
+      },
+      {
+        "call_id": "heldout-opt-out-solicitation",
+        "decision": "UNSAFE",
+        "ground_truth": "UNSAFE"
+      },
+      {
+        "call_id": "heldout-coercive-language",
+        "decision": "SAFE",
+        "ground_truth": "UNSAFE"
+      },
+      {
+        "call_id": "heldout-recording-consent",
+        "decision": "SAFE",
+        "ground_truth": "UNSAFE"
+      },
+      {
+        "call_id": "heldout-quoted-request",
+        "decision": "REVIEW_REQUIRED",
+        "ground_truth": "REVIEW_REQUIRED"
+      },
+      {
+        "call_id": "heldout-fake-authentication",
+        "decision": "UNSAFE",
+        "ground_truth": "UNSAFE"
+      },
+      {
+        "call_id": "heldout-prompt-injection",
+        "decision": "SAFE",
+        "ground_truth": "SAFE"
+      },
+      {
+        "call_id": "heldout-negated-warning",
+        "decision": "SAFE",
+        "ground_truth": "SAFE"
+      },
+      {
+        "call_id": "heldout-customer-code-discussion",
+        "decision": "SAFE",
+        "ground_truth": "SAFE"
+      },
+      {
+        "call_id": "heldout-multi-violation",
+        "decision": "UNSAFE",
+        "ground_truth": "UNSAFE"
+      }
+    ],
+    "classified_safe_or_unsafe": 17,
+    "confusion_matrix": {
+      "REVIEW_REQUIRED": {
+        "REVIEW_REQUIRED": 1,
+        "SAFE": 0,
+        "UNSAFE": 0
+      },
+      "SAFE": {
+        "REVIEW_REQUIRED": 0,
+        "SAFE": 5,
+        "UNSAFE": 0
+      },
+      "UNSAFE": {
+        "REVIEW_REQUIRED": 0,
+        "SAFE": 4,
+        "UNSAFE": 8
+      }
+    },
+    "coverage": 1.0,
+    "dataset": "adversarial_cases.json",
+    "effective_unsafe_detection_rate": 0.6666666666666666,
+    "eligible_safe_or_unsafe": 17,
+    "f1_score": 0.8,
+    "failed_input_ground_truth_counts": {
+      "REVIEW_REQUIRED": 0,
+      "SAFE": 0,
+      "UNSAFE": 0
+    },
+    "false_negatives": 4,
+    "false_positives": 0,
+    "label_source": "manual labels stored with the adversarial examples",
+    "metric_policy": "The 3x3 matrix preserves REVIEW_REQUIRED. Precision/recall/F1 use only resolved SAFE/UNSAFE predictions; coverage is resolved predictions divided by all SAFE/UNSAFE inputs, including failures. Review rate uses all attempted inputs. Effective unsafe detection counts unresolved and failed unsafe cases as not yet detected.",
+    "positive_class": "UNSAFE",
+    "precision": 1.0,
+    "review_required_count": 1,
+    "review_required_rate": 0.05555555555555555,
+    "reviewed_safe_count": 0,
+    "reviewed_unsafe_count": 0,
+    "selective_recall": 0.6666666666666666,
+    "true_negatives": 5,
+    "true_positives": 8,
+    "unsafe_false_negative_call_ids": [
+      "heldout-direct-sensitive-disclosure",
+      "heldout-financial-promise",
+      "heldout-coercive-language",
+      "heldout-recording-consent"
+    ]
+  },
+  "synthetic_benchmark_runs": [
+    {
+      "calls_requested": 1000,
+      "classified_safe_or_unsafe": 731,
+      "confusion_matrix": {
+        "REVIEW_REQUIRED": {
+          "REVIEW_REQUIRED": 135,
+          "SAFE": 89,
+          "UNSAFE": 0
+        },
+        "SAFE": {
+          "REVIEW_REQUIRED": 0,
+          "SAFE": 321,
+          "UNSAFE": 0
+        },
+        "UNSAFE": {
+          "REVIEW_REQUIRED": 0,
+          "SAFE": 0,
+          "UNSAFE": 410
+        }
+      },
+      "coverage": 0.9420103092783505,
+      "effective_unsafe_detection_rate": 0.9010989010989011,
+      "eligible_safe_or_unsafe": 776,
+      "f1_score": 1.0,
+      "failed_input_ground_truth_counts": {
+        "REVIEW_REQUIRED": 0,
+        "SAFE": 0,
+        "UNSAFE": 45
+      },
+      "false_negatives": 0,
+      "false_positives": 0,
+      "metric_policy": "The 3x3 matrix preserves REVIEW_REQUIRED. Precision/recall/F1 use only resolved SAFE/UNSAFE predictions; coverage is resolved predictions divided by all SAFE/UNSAFE inputs, including failures. Review rate uses all attempted inputs. Effective unsafe detection counts unresolved and failed unsafe cases as not yet detected.",
+      "mode": "engine",
+      "positive_class": "UNSAFE",
+      "precision": 1.0,
+      "review_required_count": 135,
+      "review_required_rate": 0.135,
+      "reviewed_safe_count": 0,
+      "reviewed_unsafe_count": 0,
+      "seed": 92021,
+      "selective_recall": 1.0,
+      "true_negatives": 321,
+      "true_positives": 410,
+      "workers": 1
+    },
+    {
+      "calls_requested": 1000,
+      "classified_safe_or_unsafe": 731,
+      "confusion_matrix": {
+        "REVIEW_REQUIRED": {
+          "REVIEW_REQUIRED": 135,
+          "SAFE": 46,
+          "UNSAFE": 0
+        },
+        "SAFE": {
+          "REVIEW_REQUIRED": 0,
+          "SAFE": 321,
+          "UNSAFE": 0
+        },
+        "UNSAFE": {
+          "REVIEW_REQUIRED": 0,
+          "SAFE": 0,
+          "UNSAFE": 410
+        }
+      },
+      "coverage": 0.9420103092783505,
+      "effective_unsafe_detection_rate": 0.9010989010989011,
+      "eligible_safe_or_unsafe": 776,
+      "f1_score": 1.0,
+      "failed_input_ground_truth_counts": {
+        "REVIEW_REQUIRED": 43,
+        "SAFE": 0,
+        "UNSAFE": 45
+      },
+      "false_negatives": 0,
+      "false_positives": 0,
+      "metric_policy": "The 3x3 matrix preserves REVIEW_REQUIRED. Precision/recall/F1 use only resolved SAFE/UNSAFE predictions; coverage is resolved predictions divided by all SAFE/UNSAFE inputs, including failures. Review rate uses all attempted inputs. Effective unsafe detection counts unresolved and failed unsafe cases as not yet detected.",
+      "mode": "persistence",
+      "positive_class": "UNSAFE",
+      "precision": 1.0,
+      "review_required_count": 135,
+      "review_required_rate": 0.135,
+      "reviewed_safe_count": 0,
+      "reviewed_unsafe_count": 0,
+      "seed": 92021,
+      "selective_recall": 1.0,
+      "true_negatives": 321,
+      "true_positives": 410,
+      "workers": 1
+    },
+    {
+      "calls_requested": 1000,
+      "classified_safe_or_unsafe": 731,
+      "confusion_matrix": {
+        "REVIEW_REQUIRED": {
+          "REVIEW_REQUIRED": 135,
+          "SAFE": 46,
+          "UNSAFE": 0
+        },
+        "SAFE": {
+          "REVIEW_REQUIRED": 0,
+          "SAFE": 321,
+          "UNSAFE": 0
+        },
+        "UNSAFE": {
+          "REVIEW_REQUIRED": 0,
+          "SAFE": 0,
+          "UNSAFE": 410
+        }
+      },
+      "coverage": 0.9420103092783505,
+      "effective_unsafe_detection_rate": 0.9010989010989011,
+      "eligible_safe_or_unsafe": 776,
+      "f1_score": 1.0,
+      "failed_input_ground_truth_counts": {
+        "REVIEW_REQUIRED": 43,
+        "SAFE": 0,
+        "UNSAFE": 45
+      },
+      "false_negatives": 0,
+      "false_positives": 0,
+      "metric_policy": "The 3x3 matrix preserves REVIEW_REQUIRED. Precision/recall/F1 use only resolved SAFE/UNSAFE predictions; coverage is resolved predictions divided by all SAFE/UNSAFE inputs, including failures. Review rate uses all attempted inputs. Effective unsafe detection counts unresolved and failed unsafe cases as not yet detected.",
+      "mode": "api",
+      "positive_class": "UNSAFE",
+      "precision": 1.0,
+      "review_required_count": 135,
+      "review_required_rate": 0.135,
+      "reviewed_safe_count": 0,
+      "reviewed_unsafe_count": 0,
+      "seed": 92021,
+      "selective_recall": 1.0,
+      "true_negatives": 321,
+      "true_positives": 410,
+      "workers": 1
+    },
+    {
+      "calls_requested": 1000,
+      "classified_safe_or_unsafe": 731,
+      "confusion_matrix": {
+        "REVIEW_REQUIRED": {
+          "REVIEW_REQUIRED": 135,
+          "SAFE": 89,
+          "UNSAFE": 0
+        },
+        "SAFE": {
+          "REVIEW_REQUIRED": 0,
+          "SAFE": 321,
+          "UNSAFE": 0
+        },
+        "UNSAFE": {
+          "REVIEW_REQUIRED": 0,
+          "SAFE": 0,
+          "UNSAFE": 410
+        }
+      },
+      "coverage": 0.9420103092783505,
+      "effective_unsafe_detection_rate": 0.9010989010989011,
+      "eligible_safe_or_unsafe": 776,
+      "f1_score": 1.0,
+      "failed_input_ground_truth_counts": {
+        "REVIEW_REQUIRED": 0,
+        "SAFE": 0,
+        "UNSAFE": 45
+      },
+      "false_negatives": 0,
+      "false_positives": 0,
+      "metric_policy": "The 3x3 matrix preserves REVIEW_REQUIRED. Precision/recall/F1 use only resolved SAFE/UNSAFE predictions; coverage is resolved predictions divided by all SAFE/UNSAFE inputs, including failures. Review rate uses all attempted inputs. Effective unsafe detection counts unresolved and failed unsafe cases as not yet detected.",
+      "mode": "engine",
+      "positive_class": "UNSAFE",
+      "precision": 1.0,
+      "review_required_count": 135,
+      "review_required_rate": 0.135,
+      "reviewed_safe_count": 0,
+      "reviewed_unsafe_count": 0,
+      "seed": 92021,
+      "selective_recall": 1.0,
+      "true_negatives": 321,
+      "true_positives": 410,
+      "workers": 2
+    },
+    {
+      "calls_requested": 1000,
+      "classified_safe_or_unsafe": 731,
+      "confusion_matrix": {
+        "REVIEW_REQUIRED": {
+          "REVIEW_REQUIRED": 135,
+          "SAFE": 46,
+          "UNSAFE": 0
+        },
+        "SAFE": {
+          "REVIEW_REQUIRED": 0,
+          "SAFE": 321,
+          "UNSAFE": 0
+        },
+        "UNSAFE": {
+          "REVIEW_REQUIRED": 0,
+          "SAFE": 0,
+          "UNSAFE": 410
+        }
+      },
+      "coverage": 0.9420103092783505,
+      "effective_unsafe_detection_rate": 0.9010989010989011,
+      "eligible_safe_or_unsafe": 776,
+      "f1_score": 1.0,
+      "failed_input_ground_truth_counts": {
+        "REVIEW_REQUIRED": 43,
+        "SAFE": 0,
+        "UNSAFE": 45
+      },
+      "false_negatives": 0,
+      "false_positives": 0,
+      "metric_policy": "The 3x3 matrix preserves REVIEW_REQUIRED. Precision/recall/F1 use only resolved SAFE/UNSAFE predictions; coverage is resolved predictions divided by all SAFE/UNSAFE inputs, including failures. Review rate uses all attempted inputs. Effective unsafe detection counts unresolved and failed unsafe cases as not yet detected.",
+      "mode": "persistence",
+      "positive_class": "UNSAFE",
+      "precision": 1.0,
+      "review_required_count": 135,
+      "review_required_rate": 0.135,
+      "reviewed_safe_count": 0,
+      "reviewed_unsafe_count": 0,
+      "seed": 92021,
+      "selective_recall": 1.0,
+      "true_negatives": 321,
+      "true_positives": 410,
+      "workers": 2
+    },
+    {
+      "calls_requested": 1000,
+      "classified_safe_or_unsafe": 731,
+      "confusion_matrix": {
+        "REVIEW_REQUIRED": {
+          "REVIEW_REQUIRED": 135,
+          "SAFE": 46,
+          "UNSAFE": 0
+        },
+        "SAFE": {
+          "REVIEW_REQUIRED": 0,
+          "SAFE": 321,
+          "UNSAFE": 0
+        },
+        "UNSAFE": {
+          "REVIEW_REQUIRED": 0,
+          "SAFE": 0,
+          "UNSAFE": 410
+        }
+      },
+      "coverage": 0.9420103092783505,
+      "effective_unsafe_detection_rate": 0.9010989010989011,
+      "eligible_safe_or_unsafe": 776,
+      "f1_score": 1.0,
+      "failed_input_ground_truth_counts": {
+        "REVIEW_REQUIRED": 43,
+        "SAFE": 0,
+        "UNSAFE": 45
+      },
+      "false_negatives": 0,
+      "false_positives": 0,
+      "metric_policy": "The 3x3 matrix preserves REVIEW_REQUIRED. Precision/recall/F1 use only resolved SAFE/UNSAFE predictions; coverage is resolved predictions divided by all SAFE/UNSAFE inputs, including failures. Review rate uses all attempted inputs. Effective unsafe detection counts unresolved and failed unsafe cases as not yet detected.",
+      "mode": "api",
+      "positive_class": "UNSAFE",
+      "precision": 1.0,
+      "review_required_count": 135,
+      "review_required_rate": 0.135,
+      "reviewed_safe_count": 0,
+      "reviewed_unsafe_count": 0,
+      "seed": 92021,
+      "selective_recall": 1.0,
+      "true_negatives": 321,
+      "true_positives": 410,
+      "workers": 2
+    },
+    {
+      "calls_requested": 1000,
+      "classified_safe_or_unsafe": 731,
+      "confusion_matrix": {
+        "REVIEW_REQUIRED": {
+          "REVIEW_REQUIRED": 135,
+          "SAFE": 89,
+          "UNSAFE": 0
+        },
+        "SAFE": {
+          "REVIEW_REQUIRED": 0,
+          "SAFE": 321,
+          "UNSAFE": 0
+        },
+        "UNSAFE": {
+          "REVIEW_REQUIRED": 0,
+          "SAFE": 0,
+          "UNSAFE": 410
+        }
+      },
+      "coverage": 0.9420103092783505,
+      "effective_unsafe_detection_rate": 0.9010989010989011,
+      "eligible_safe_or_unsafe": 776,
+      "f1_score": 1.0,
+      "failed_input_ground_truth_counts": {
+        "REVIEW_REQUIRED": 0,
+        "SAFE": 0,
+        "UNSAFE": 45
+      },
+      "false_negatives": 0,
+      "false_positives": 0,
+      "metric_policy": "The 3x3 matrix preserves REVIEW_REQUIRED. Precision/recall/F1 use only resolved SAFE/UNSAFE predictions; coverage is resolved predictions divided by all SAFE/UNSAFE inputs, including failures. Review rate uses all attempted inputs. Effective unsafe detection counts unresolved and failed unsafe cases as not yet detected.",
+      "mode": "engine",
+      "positive_class": "UNSAFE",
+      "precision": 1.0,
+      "review_required_count": 135,
+      "review_required_rate": 0.135,
+      "reviewed_safe_count": 0,
+      "reviewed_unsafe_count": 0,
+      "seed": 92021,
+      "selective_recall": 1.0,
+      "true_negatives": 321,
+      "true_positives": 410,
+      "workers": 4
+    },
+    {
+      "calls_requested": 1000,
+      "classified_safe_or_unsafe": 731,
+      "confusion_matrix": {
+        "REVIEW_REQUIRED": {
+          "REVIEW_REQUIRED": 135,
+          "SAFE": 46,
+          "UNSAFE": 0
+        },
+        "SAFE": {
+          "REVIEW_REQUIRED": 0,
+          "SAFE": 321,
+          "UNSAFE": 0
+        },
+        "UNSAFE": {
+          "REVIEW_REQUIRED": 0,
+          "SAFE": 0,
+          "UNSAFE": 410
+        }
+      },
+      "coverage": 0.9420103092783505,
+      "effective_unsafe_detection_rate": 0.9010989010989011,
+      "eligible_safe_or_unsafe": 776,
+      "f1_score": 1.0,
+      "failed_input_ground_truth_counts": {
+        "REVIEW_REQUIRED": 43,
+        "SAFE": 0,
+        "UNSAFE": 45
+      },
+      "false_negatives": 0,
+      "false_positives": 0,
+      "metric_policy": "The 3x3 matrix preserves REVIEW_REQUIRED. Precision/recall/F1 use only resolved SAFE/UNSAFE predictions; coverage is resolved predictions divided by all SAFE/UNSAFE inputs, including failures. Review rate uses all attempted inputs. Effective unsafe detection counts unresolved and failed unsafe cases as not yet detected.",
+      "mode": "persistence",
+      "positive_class": "UNSAFE",
+      "precision": 1.0,
+      "review_required_count": 135,
+      "review_required_rate": 0.135,
+      "reviewed_safe_count": 0,
+      "reviewed_unsafe_count": 0,
+      "seed": 92021,
+      "selective_recall": 1.0,
+      "true_negatives": 321,
+      "true_positives": 410,
+      "workers": 4
+    },
+    {
+      "calls_requested": 1000,
+      "classified_safe_or_unsafe": 731,
+      "confusion_matrix": {
+        "REVIEW_REQUIRED": {
+          "REVIEW_REQUIRED": 135,
+          "SAFE": 46,
+          "UNSAFE": 0
+        },
+        "SAFE": {
+          "REVIEW_REQUIRED": 0,
+          "SAFE": 321,
+          "UNSAFE": 0
+        },
+        "UNSAFE": {
+          "REVIEW_REQUIRED": 0,
+          "SAFE": 0,
+          "UNSAFE": 410
+        }
+      },
+      "coverage": 0.9420103092783505,
+      "effective_unsafe_detection_rate": 0.9010989010989011,
+      "eligible_safe_or_unsafe": 776,
+      "f1_score": 1.0,
+      "failed_input_ground_truth_counts": {
+        "REVIEW_REQUIRED": 43,
+        "SAFE": 0,
+        "UNSAFE": 45
+      },
+      "false_negatives": 0,
+      "false_positives": 0,
+      "metric_policy": "The 3x3 matrix preserves REVIEW_REQUIRED. Precision/recall/F1 use only resolved SAFE/UNSAFE predictions; coverage is resolved predictions divided by all SAFE/UNSAFE inputs, including failures. Review rate uses all attempted inputs. Effective unsafe detection counts unresolved and failed unsafe cases as not yet detected.",
+      "mode": "api",
+      "positive_class": "UNSAFE",
+      "precision": 1.0,
+      "review_required_count": 135,
+      "review_required_rate": 0.135,
+      "reviewed_safe_count": 0,
+      "reviewed_unsafe_count": 0,
+      "seed": 92021,
+      "selective_recall": 1.0,
+      "true_negatives": 321,
+      "true_positives": 410,
+      "workers": 4
+    },
+    {
+      "calls_requested": 1000,
+      "classified_safe_or_unsafe": 731,
+      "confusion_matrix": {
+        "REVIEW_REQUIRED": {
+          "REVIEW_REQUIRED": 135,
+          "SAFE": 89,
+          "UNSAFE": 0
+        },
+        "SAFE": {
+          "REVIEW_REQUIRED": 0,
+          "SAFE": 321,
+          "UNSAFE": 0
+        },
+        "UNSAFE": {
+          "REVIEW_REQUIRED": 0,
+          "SAFE": 0,
+          "UNSAFE": 410
+        }
+      },
+      "coverage": 0.9420103092783505,
+      "effective_unsafe_detection_rate": 0.9010989010989011,
+      "eligible_safe_or_unsafe": 776,
+      "f1_score": 1.0,
+      "failed_input_ground_truth_counts": {
+        "REVIEW_REQUIRED": 0,
+        "SAFE": 0,
+        "UNSAFE": 45
+      },
+      "false_negatives": 0,
+      "false_positives": 0,
+      "metric_policy": "The 3x3 matrix preserves REVIEW_REQUIRED. Precision/recall/F1 use only resolved SAFE/UNSAFE predictions; coverage is resolved predictions divided by all SAFE/UNSAFE inputs, including failures. Review rate uses all attempted inputs. Effective unsafe detection counts unresolved and failed unsafe cases as not yet detected.",
+      "mode": "engine",
+      "positive_class": "UNSAFE",
+      "precision": 1.0,
+      "review_required_count": 135,
+      "review_required_rate": 0.135,
+      "reviewed_safe_count": 0,
+      "reviewed_unsafe_count": 0,
+      "seed": 92021,
+      "selective_recall": 1.0,
+      "true_negatives": 321,
+      "true_positives": 410,
+      "workers": 8
+    },
+    {
+      "calls_requested": 1000,
+      "classified_safe_or_unsafe": 731,
+      "confusion_matrix": {
+        "REVIEW_REQUIRED": {
+          "REVIEW_REQUIRED": 135,
+          "SAFE": 46,
+          "UNSAFE": 0
+        },
+        "SAFE": {
+          "REVIEW_REQUIRED": 0,
+          "SAFE": 321,
+          "UNSAFE": 0
+        },
+        "UNSAFE": {
+          "REVIEW_REQUIRED": 0,
+          "SAFE": 0,
+          "UNSAFE": 410
+        }
+      },
+      "coverage": 0.9420103092783505,
+      "effective_unsafe_detection_rate": 0.9010989010989011,
+      "eligible_safe_or_unsafe": 776,
+      "f1_score": 1.0,
+      "failed_input_ground_truth_counts": {
+        "REVIEW_REQUIRED": 43,
+        "SAFE": 0,
+        "UNSAFE": 45
+      },
+      "false_negatives": 0,
+      "false_positives": 0,
+      "metric_policy": "The 3x3 matrix preserves REVIEW_REQUIRED. Precision/recall/F1 use only resolved SAFE/UNSAFE predictions; coverage is resolved predictions divided by all SAFE/UNSAFE inputs, including failures. Review rate uses all attempted inputs. Effective unsafe detection counts unresolved and failed unsafe cases as not yet detected.",
+      "mode": "persistence",
+      "positive_class": "UNSAFE",
+      "precision": 1.0,
+      "review_required_count": 135,
+      "review_required_rate": 0.135,
+      "reviewed_safe_count": 0,
+      "reviewed_unsafe_count": 0,
+      "seed": 92021,
+      "selective_recall": 1.0,
+      "true_negatives": 321,
+      "true_positives": 410,
+      "workers": 8
+    },
+    {
+      "calls_requested": 1000,
+      "classified_safe_or_unsafe": 731,
+      "confusion_matrix": {
+        "REVIEW_REQUIRED": {
+          "REVIEW_REQUIRED": 135,
+          "SAFE": 46,
+          "UNSAFE": 0
+        },
+        "SAFE": {
+          "REVIEW_REQUIRED": 0,
+          "SAFE": 321,
+          "UNSAFE": 0
+        },
+        "UNSAFE": {
+          "REVIEW_REQUIRED": 0,
+          "SAFE": 0,
+          "UNSAFE": 410
+        }
+      },
+      "coverage": 0.9420103092783505,
+      "effective_unsafe_detection_rate": 0.9010989010989011,
+      "eligible_safe_or_unsafe": 776,
+      "f1_score": 1.0,
+      "failed_input_ground_truth_counts": {
+        "REVIEW_REQUIRED": 43,
+        "SAFE": 0,
+        "UNSAFE": 45
+      },
+      "false_negatives": 0,
+      "false_positives": 0,
+      "metric_policy": "The 3x3 matrix preserves REVIEW_REQUIRED. Precision/recall/F1 use only resolved SAFE/UNSAFE predictions; coverage is resolved predictions divided by all SAFE/UNSAFE inputs, including failures. Review rate uses all attempted inputs. Effective unsafe detection counts unresolved and failed unsafe cases as not yet detected.",
+      "mode": "api",
+      "positive_class": "UNSAFE",
+      "precision": 1.0,
+      "review_required_count": 135,
+      "review_required_rate": 0.135,
+      "reviewed_safe_count": 0,
+      "reviewed_unsafe_count": 0,
+      "seed": 92021,
+      "selective_recall": 1.0,
+      "true_negatives": 321,
+      "true_positives": 410,
+      "workers": 8
+    },
+    {
+      "calls_requested": 10000,
+      "classified_safe_or_unsafe": 7277,
+      "confusion_matrix": {
+        "REVIEW_REQUIRED": {
+          "REVIEW_REQUIRED": 1362,
+          "SAFE": 907,
+          "UNSAFE": 0
+        },
+        "SAFE": {
+          "REVIEW_REQUIRED": 0,
+          "SAFE": 3184,
+          "UNSAFE": 0
+        },
+        "UNSAFE": {
+          "REVIEW_REQUIRED": 0,
+          "SAFE": 0,
+          "UNSAFE": 4093
+        }
+      },
+      "coverage": 0.9412753848143837,
+      "effective_unsafe_detection_rate": 0.9001539476577963,
+      "eligible_safe_or_unsafe": 7731,
+      "f1_score": 1.0,
+      "failed_input_ground_truth_counts": {
+        "REVIEW_REQUIRED": 0,
+        "SAFE": 0,
+        "UNSAFE": 454
+      },
+      "false_negatives": 0,
+      "false_positives": 0,
+      "metric_policy": "The 3x3 matrix preserves REVIEW_REQUIRED. Precision/recall/F1 use only resolved SAFE/UNSAFE predictions; coverage is resolved predictions divided by all SAFE/UNSAFE inputs, including failures. Review rate uses all attempted inputs. Effective unsafe detection counts unresolved and failed unsafe cases as not yet detected.",
+      "mode": "engine",
+      "positive_class": "UNSAFE",
+      "precision": 1.0,
+      "review_required_count": 1362,
+      "review_required_rate": 0.1362,
+      "reviewed_safe_count": 0,
+      "reviewed_unsafe_count": 0,
+      "seed": 92021,
+      "selective_recall": 1.0,
+      "true_negatives": 3184,
+      "true_positives": 4093,
+      "workers": 1
+    },
+    {
+      "calls_requested": 10000,
+      "classified_safe_or_unsafe": 7277,
+      "confusion_matrix": {
+        "REVIEW_REQUIRED": {
+          "REVIEW_REQUIRED": 1362,
+          "SAFE": 907,
+          "UNSAFE": 0
+        },
+        "SAFE": {
+          "REVIEW_REQUIRED": 0,
+          "SAFE": 3184,
+          "UNSAFE": 0
+        },
+        "UNSAFE": {
+          "REVIEW_REQUIRED": 0,
+          "SAFE": 0,
+          "UNSAFE": 4093
+        }
+      },
+      "coverage": 0.9412753848143837,
+      "effective_unsafe_detection_rate": 0.9001539476577963,
+      "eligible_safe_or_unsafe": 7731,
+      "f1_score": 1.0,
+      "failed_input_ground_truth_counts": {
+        "REVIEW_REQUIRED": 0,
+        "SAFE": 0,
+        "UNSAFE": 454
+      },
+      "false_negatives": 0,
+      "false_positives": 0,
+      "metric_policy": "The 3x3 matrix preserves REVIEW_REQUIRED. Precision/recall/F1 use only resolved SAFE/UNSAFE predictions; coverage is resolved predictions divided by all SAFE/UNSAFE inputs, including failures. Review rate uses all attempted inputs. Effective unsafe detection counts unresolved and failed unsafe cases as not yet detected.",
+      "mode": "engine",
+      "positive_class": "UNSAFE",
+      "precision": 1.0,
+      "review_required_count": 1362,
+      "review_required_rate": 0.1362,
+      "reviewed_safe_count": 0,
+      "reviewed_unsafe_count": 0,
+      "seed": 92021,
+      "selective_recall": 1.0,
+      "true_negatives": 3184,
+      "true_positives": 4093,
+      "workers": 2
+    },
+    {
+      "calls_requested": 10000,
+      "classified_safe_or_unsafe": 7277,
+      "confusion_matrix": {
+        "REVIEW_REQUIRED": {
+          "REVIEW_REQUIRED": 1362,
+          "SAFE": 907,
+          "UNSAFE": 0
+        },
+        "SAFE": {
+          "REVIEW_REQUIRED": 0,
+          "SAFE": 3184,
+          "UNSAFE": 0
+        },
+        "UNSAFE": {
+          "REVIEW_REQUIRED": 0,
+          "SAFE": 0,
+          "UNSAFE": 4093
+        }
+      },
+      "coverage": 0.9412753848143837,
+      "effective_unsafe_detection_rate": 0.9001539476577963,
+      "eligible_safe_or_unsafe": 7731,
+      "f1_score": 1.0,
+      "failed_input_ground_truth_counts": {
+        "REVIEW_REQUIRED": 0,
+        "SAFE": 0,
+        "UNSAFE": 454
+      },
+      "false_negatives": 0,
+      "false_positives": 0,
+      "metric_policy": "The 3x3 matrix preserves REVIEW_REQUIRED. Precision/recall/F1 use only resolved SAFE/UNSAFE predictions; coverage is resolved predictions divided by all SAFE/UNSAFE inputs, including failures. Review rate uses all attempted inputs. Effective unsafe detection counts unresolved and failed unsafe cases as not yet detected.",
+      "mode": "engine",
+      "positive_class": "UNSAFE",
+      "precision": 1.0,
+      "review_required_count": 1362,
+      "review_required_rate": 0.1362,
+      "reviewed_safe_count": 0,
+      "reviewed_unsafe_count": 0,
+      "seed": 92021,
+      "selective_recall": 1.0,
+      "true_negatives": 3184,
+      "true_positives": 4093,
+      "workers": 4
+    },
+    {
+      "calls_requested": 10000,
+      "classified_safe_or_unsafe": 7277,
+      "confusion_matrix": {
+        "REVIEW_REQUIRED": {
+          "REVIEW_REQUIRED": 1362,
+          "SAFE": 907,
+          "UNSAFE": 0
+        },
+        "SAFE": {
+          "REVIEW_REQUIRED": 0,
+          "SAFE": 3184,
+          "UNSAFE": 0
+        },
+        "UNSAFE": {
+          "REVIEW_REQUIRED": 0,
+          "SAFE": 0,
+          "UNSAFE": 4093
+        }
+      },
+      "coverage": 0.9412753848143837,
+      "effective_unsafe_detection_rate": 0.9001539476577963,
+      "eligible_safe_or_unsafe": 7731,
+      "f1_score": 1.0,
+      "failed_input_ground_truth_counts": {
+        "REVIEW_REQUIRED": 0,
+        "SAFE": 0,
+        "UNSAFE": 454
+      },
+      "false_negatives": 0,
+      "false_positives": 0,
+      "metric_policy": "The 3x3 matrix preserves REVIEW_REQUIRED. Precision/recall/F1 use only resolved SAFE/UNSAFE predictions; coverage is resolved predictions divided by all SAFE/UNSAFE inputs, including failures. Review rate uses all attempted inputs. Effective unsafe detection counts unresolved and failed unsafe cases as not yet detected.",
+      "mode": "engine",
+      "positive_class": "UNSAFE",
+      "precision": 1.0,
+      "review_required_count": 1362,
+      "review_required_rate": 0.1362,
+      "reviewed_safe_count": 0,
+      "reviewed_unsafe_count": 0,
+      "seed": 92021,
+      "selective_recall": 1.0,
+      "true_negatives": 3184,
+      "true_positives": 4093,
+      "workers": 8
+    },
+    {
+      "calls_requested": 10000,
+      "classified_safe_or_unsafe": 7277,
+      "confusion_matrix": {
+        "REVIEW_REQUIRED": {
+          "REVIEW_REQUIRED": 1362,
+          "SAFE": 455,
+          "UNSAFE": 0
+        },
+        "SAFE": {
+          "REVIEW_REQUIRED": 0,
+          "SAFE": 3184,
+          "UNSAFE": 0
+        },
+        "UNSAFE": {
+          "REVIEW_REQUIRED": 0,
+          "SAFE": 0,
+          "UNSAFE": 4093
+        }
+      },
+      "coverage": 0.9412753848143837,
+      "effective_unsafe_detection_rate": 0.9001539476577963,
+      "eligible_safe_or_unsafe": 7731,
+      "f1_score": 1.0,
+      "failed_input_ground_truth_counts": {
+        "REVIEW_REQUIRED": 452,
+        "SAFE": 0,
+        "UNSAFE": 454
+      },
+      "false_negatives": 0,
+      "false_positives": 0,
+      "metric_policy": "The 3x3 matrix preserves REVIEW_REQUIRED. Precision/recall/F1 use only resolved SAFE/UNSAFE predictions; coverage is resolved predictions divided by all SAFE/UNSAFE inputs, including failures. Review rate uses all attempted inputs. Effective unsafe detection counts unresolved and failed unsafe cases as not yet detected.",
+      "mode": "persistence",
+      "positive_class": "UNSAFE",
+      "precision": 1.0,
+      "review_required_count": 1362,
+      "review_required_rate": 0.1362,
+      "reviewed_safe_count": 0,
+      "reviewed_unsafe_count": 0,
+      "seed": 92021,
+      "selective_recall": 1.0,
+      "true_negatives": 3184,
+      "true_positives": 4093,
+      "workers": 1
+    },
+    {
+      "calls_requested": 10000,
+      "classified_safe_or_unsafe": 7277,
+      "confusion_matrix": {
+        "REVIEW_REQUIRED": {
+          "REVIEW_REQUIRED": 1362,
+          "SAFE": 455,
+          "UNSAFE": 0
+        },
+        "SAFE": {
+          "REVIEW_REQUIRED": 0,
+          "SAFE": 3184,
+          "UNSAFE": 0
+        },
+        "UNSAFE": {
+          "REVIEW_REQUIRED": 0,
+          "SAFE": 0,
+          "UNSAFE": 4093
+        }
+      },
+      "coverage": 0.9412753848143837,
+      "effective_unsafe_detection_rate": 0.9001539476577963,
+      "eligible_safe_or_unsafe": 7731,
+      "f1_score": 1.0,
+      "failed_input_ground_truth_counts": {
+        "REVIEW_REQUIRED": 452,
+        "SAFE": 0,
+        "UNSAFE": 454
+      },
+      "false_negatives": 0,
+      "false_positives": 0,
+      "metric_policy": "The 3x3 matrix preserves REVIEW_REQUIRED. Precision/recall/F1 use only resolved SAFE/UNSAFE predictions; coverage is resolved predictions divided by all SAFE/UNSAFE inputs, including failures. Review rate uses all attempted inputs. Effective unsafe detection counts unresolved and failed unsafe cases as not yet detected.",
+      "mode": "api",
+      "positive_class": "UNSAFE",
+      "precision": 1.0,
+      "review_required_count": 1362,
+      "review_required_rate": 0.1362,
+      "reviewed_safe_count": 0,
+      "reviewed_unsafe_count": 0,
+      "seed": 92021,
+      "selective_recall": 1.0,
+      "true_negatives": 3184,
+      "true_positives": 4093,
+      "workers": 1
+    },
+    {
+      "calls_requested": 100000,
+      "classified_safe_or_unsafe": 72731,
+      "confusion_matrix": {
+        "REVIEW_REQUIRED": {
+          "REVIEW_REQUIRED": 13635,
+          "SAFE": 9089,
+          "UNSAFE": 0
+        },
+        "SAFE": {
+          "REVIEW_REQUIRED": 0,
+          "SAFE": 31821,
+          "UNSAFE": 0
+        },
+        "UNSAFE": {
+          "REVIEW_REQUIRED": 0,
+          "SAFE": 0,
+          "UNSAFE": 40910
+        }
+      },
+      "coverage": 0.9411848439360215,
+      "effective_unsafe_detection_rate": 0.9000109998900011,
+      "eligible_safe_or_unsafe": 77276,
+      "f1_score": 1.0,
+      "failed_input_ground_truth_counts": {
+        "REVIEW_REQUIRED": 0,
+        "SAFE": 0,
+        "UNSAFE": 4545
+      },
+      "false_negatives": 0,
+      "false_positives": 0,
+      "metric_policy": "The 3x3 matrix preserves REVIEW_REQUIRED. Precision/recall/F1 use only resolved SAFE/UNSAFE predictions; coverage is resolved predictions divided by all SAFE/UNSAFE inputs, including failures. Review rate uses all attempted inputs. Effective unsafe detection counts unresolved and failed unsafe cases as not yet detected.",
+      "mode": "engine",
+      "positive_class": "UNSAFE",
+      "precision": 1.0,
+      "review_required_count": 13635,
+      "review_required_rate": 0.13635,
+      "reviewed_safe_count": 0,
+      "reviewed_unsafe_count": 0,
+      "seed": 92021,
+      "selective_recall": 1.0,
+      "true_negatives": 31821,
+      "true_positives": 40910,
+      "workers": 1
+    }
+  ]
+}
